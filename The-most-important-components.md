@@ -1,4 +1,3 @@
-# The most important components
 ![Componentdiagramm](https://github.com/ofreivogel/wte4j/blob/master/doc/images/Components.png)
 <table>
 <tr>
