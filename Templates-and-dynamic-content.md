@@ -1,1 +1,2 @@
-ggg
+## Document generation
+## Creating a template
