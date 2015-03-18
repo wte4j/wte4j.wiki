@@ -25,8 +25,3 @@
 <td>Repräsentiert eine einzelne Vorlage. Erstellt aus der Vorlagendefinition und übergebende Daten ein Dokument. Fragt den WteModelService die übergebenen Daten zu verarbeiten und in ein Internes Datenmodell zu kapseln.</td>
 </tr>
 </table>
-
-
-# Templates and dynamic content
-## Document generation
-## Creating a template
