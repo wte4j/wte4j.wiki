@@ -6,4 +6,20 @@
 ## Creating a template
 # Glossary
 
-[ <table> <tr> <th>Berlin</th> <th>Hamburg</th> <th>München</th> </tr> <tr> <td>Miljöh</td> <td>Kiez</td> <td>Bierdampf</td> </tr> <tr> <td>Buletten</td> <td>Frikadellen</td> <td>Fleischpflanzerl</td> </tr> </table>]
+<table>
+<tr>
+ <th>Berlin</th>
+ <th>Hamburg</th>
+ <th>München</th>
+</tr>
+<tr>
+ <td>Miljöh</td>
+ <td>Kiez</td>
+ <td>Bierdampf</td>
+</tr>
+<tr>
+ <td>Buletten</td>
+ <td>Frikadellen</td>
+ <td>Fleischpflanzerl</td>
+</tr>
+</table>
