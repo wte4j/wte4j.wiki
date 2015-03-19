@@ -9,4 +9,5 @@ Um ein bestimmtes Dokument zu generieren wird zuerst im Repository die passende 
 
 ## Creating a template
 ![Creating a template](https://github.com/ofreivogel/wte4j/blob/master/doc/images/CreateNewTemplate.png)
+
 Erstellen einer neuen Vorlage erfolgt über den TemplateBuilder. Dieser erstellt auf der Basis des definierten Datenmodells (Input-Typ und Properties) ein Basisvorlage. Dazu benutzt der Builder den WteModelService. Dieser liefert ihm die Elemente des Datenmodells(Schlüssel und Typ des Inhalts). Für jedes Element erstellt der Builder in der Basisvorlage ein Content-Control.
