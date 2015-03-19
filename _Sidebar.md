@@ -1,5 +1,6 @@
 **Home**
 * [[Home]]
+* [[Glossary]]
 
 **Installation**
 * [[First steps]]
@@ -10,4 +11,3 @@
 * [[Templates & dynamic content | Templates and dynamic content]]
 * [[Handle templates | Wordtemplates]]
 * [[Own formatters]]
-* [[Glossary]]
