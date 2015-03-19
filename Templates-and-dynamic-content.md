@@ -1,3 +1,5 @@
+The base for generated documents are Microsoft Word-Documents in their XML-format (.docx and .dotx). As Placeholder for the dynamic content the Microsoft Word Content-Controls are used. How you exactly use the Content-Controls you can read [[here | https://github.com/ofreivogel/wte4j/wiki/Wordtemplates]].
+
 Als Vorlagen für die zu generierenden Dokumente dienen Word-Dokumente im XML-Format (docx und dotx). Als Marker für dynamische Inhalte werden Content-Controls eingesetzt. Die Verwendung dieser Content-Controls wird hier erklärt: Wordvorlagen. Ein dynamischer Inhalt wird durch einen eindeutigen Schlüssel (java.lang.String) identifiziert.
 
 Auflösung des Schlüssels  zum passenden Inhalt ist Aufgabe der WteDataModel-Instanzen, welche der WteModelService erstellt. Dieser erhält zur Erstellung eines WteDataModel-Instanz neben den übergebenden Daten eine Liste von Properties. Diese Properties werden pro Vorlage definiert.
