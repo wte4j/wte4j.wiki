@@ -6,22 +6,22 @@
 </tr>
 <tr>
 <td>FormatterRegistry</td>
-<td>Factory für Formatter. Formatter konvertieren Objekte in Text damit sie in eine Vorlage als Inhalt eingefügt werden können.</td>
+<td>The FormatterRegistry is the factory for Formatters. Formatters convert objects into text. This text can be used to place into a template to get a readable document out of the data and the template.</td>
 </tr>
 <tr>
 <td>TemplateRepository</td>
-<td>Verwaltet Templates. Über diese Komponente können Templates peristiert, gesucht, zum editieren gesperrt und wieder freigegeben werden.</td>
+<td>Manages the templates. In this component templates one can make templates persistent, search for templates, check templates out for editing and check in templates for useage.</td>
 </tr>
 <tr>
 <td>TemplateBuilder</td>
-<td>Erstellt ein Template mit einer Basisvorlage basierend auf dem definierten Datenmodell. Der WteModelService stellt passend zum definierten Datenmodell die dynamischen Inhalte zur Verfügung. Diese werden durch einen eindeutige ID identifiziert.</td>
+<td>The TemplateBuilder creates a raw template out of the defined data model. </td>
 </tr>
 <tr>
 <td>WteModelService</td>
-<td>Stellt Informationen zu einem definierten Datenmodell zur Verfügung. Zudem ist der Service zuständig  für eine Vorlage den Input zu verarbeiten und in ein interenes Datenmodel zu transformieren . Abhängig von den zu verwendenden Daten können unterschiedliche Implementationen dieses Service verwendet werden.</td>
+<td>The WteModelService prepares the dynamic content based on the data model. Additionally the WteModelService converts the content for a specific template into an internal Datamodel for a specific document. Depending on the used data it offers the possibility to implement different versions of the service.</td>
 </tr>
 <tr>
 <td>Template</td>
-<td>Repräsentiert eine einzelne Vorlage. Erstellt aus der Vorlagendefinition und übergebende Daten ein Dokument. Fragt den WteModelService die übergebenen Daten zu verarbeiten und in ein Internes Datenmodell zu kapseln.</td>
+<td>Represents a specific template. Erstellt aus der Vorlagendefinition und übergebende Daten ein Dokument. Fragt den WteModelService die übergebenen Daten zu verarbeiten und in ein Internes Datenmodell zu kapseln.</td>
 </tr>
 </table>
