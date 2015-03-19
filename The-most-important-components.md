@@ -22,6 +22,6 @@
 </tr>
 <tr>
 <td>Template</td>
-<td>Represents a specific template. Erstellt aus der Vorlagendefinition und übergebende Daten ein Dokument. Fragt den WteModelService die übergebenen Daten zu verarbeiten und in ein Internes Datenmodell zu kapseln.</td>
+<td>Represents a specific template. It creates a document out of the template and the corresponding data. The data is asked from the WteModelService.</td>
 </tr>
 </table>
