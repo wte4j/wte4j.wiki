@@ -1,7 +1,7 @@
-[[Home]]
+** Home **
+* [[Home]]
 
 **Installation**
-
 * [[...]]
 
 **Concept of wte4j**
