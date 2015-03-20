@@ -12,7 +12,7 @@ wte4j moduls are Maven artifacts. The simplest usage in a project is to access w
 # Setup and configure
 ## Hinzufügen der WTE4J und deren Abhängigkeiten zum Klassenpfad
 Bei Projekten, welche mit Maven gebildet werden, wird wte4j mit folgender Abhängigkeit hinzugefügt:
-<code>
+"
 <dependencies>
   .....
   <dependency>
@@ -28,5 +28,5 @@ Bei Projekten, welche mit Maven gebildet werden, wird wte4j mit folgender Abhän
   </dependency>
   ....
 <dependencies>
-</code>
+"
 wte4j verwendet das Logging Framework SLF4J. Abhängig vom verwendeten Logging-System der Anwendung, sollte das entsprechende "SLF4J Binding" verwendet werden. Hier im Beispiel wird log4j verwendet. Log4j2, Logback, JDK-Logging und Ausgabe in der Konsole sind weitere Varianten die von SLF4J unterstütz werden.
