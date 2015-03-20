@@ -6,6 +6,7 @@
 * [[First steps]]
 * [[Setup & configure]]
 
+
 **Concept of wte4j**
 * [[Most important components | The most important components]]
 * [[Templates & dynamic content | Templates and dynamic content]]
