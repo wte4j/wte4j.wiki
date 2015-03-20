@@ -12,7 +12,9 @@ wte4j moduls are Maven artifacts. The simplest usage in a project is to access w
 # Setup and configure
 ## Hinzufügen der WTE4J und deren Abhängigkeiten zum Klassenpfad
 Bei Projekten, welche mit Maven gebildet werden, wird wte4j mit folgender Abhängigkeit hinzugefügt:
-
+`
+<dependencies></dependencies>
+`
 `
 <dependencies>
 	.....
