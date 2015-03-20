@@ -32,6 +32,7 @@ The wte4j uses SLF4J as logging Framework. Depending on the used logging framewo
 
 # Setup JPA 2.0
 wte4j verwendet ein eigenes JPA Persistence-Unit mit dem Namen "wte4j-templates". Die Datei "persistence.xml" des Projektes in dem die WTE4J verwendet wird, muss entsprechend erweitert werden:
+
     <persistence ….>
     ....
       <persistence-unit name="wte4j-templates">
