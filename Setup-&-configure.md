@@ -75,10 +75,11 @@ Steuerung von Transaktionen erfolgt konfigurativ über Annotationen. Entsprechen
 Genaues Setup hängt von der Anwendung und der Laufzeitumgebung in welcher wte4j integriert wird ab und muss der Spring Dokumentation entnommen werden.
 
 Hier ein Beispiel einer Konfiguration für den Betrieb von wte4j in einem Servlet-Container, wie Tomcat:
+    
     <?xml version="1.0" encoding="UTF-8"?>
-    <beans xmlns="http://www.springframework.org/schema/beans"
-    	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-    	xmlns:tx="http://www.springframework.org/schema/tx"
+    <beans xmlns="http://www.springframework.org/schema/beans" 
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xmlns:tx="http://www.springframework.org/schema/tx"
     	....> 
     	<bean id=wte4jDataSource class="....">
     		....
