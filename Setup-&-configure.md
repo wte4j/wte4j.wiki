@@ -9,8 +9,7 @@ wte4j-admin needs a Servlet-3.0 compatible Servlet-Container.
 ## Maven 3.X
 wte4j moduls are Maven artifacts. The simplest usage in a project is to access wte4j via Maven, all the dependencies are solved automatically by Maven.
 
-# Setup and configure
-## Add wte4j and dependencies
+# Add wte4j and dependencies
 Within projects built with Maven you can add wte4j as follows:
 
     <dependencies>
@@ -29,5 +28,4 @@ Within projects built with Maven you can add wte4j as follows:
       ....
     <dependencies>
      
-
-wte4j verwendet das Logging Framework SLF4J. Abhängig vom verwendeten Logging-System der Anwendung, sollte das entsprechende "SLF4J Binding" verwendet werden. Hier im Beispiel wird log4j verwendet. Log4j2, Logback, JDK-Logging und Ausgabe in der Konsole sind weitere Varianten die von SLF4J unterstütz werden.
+The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
