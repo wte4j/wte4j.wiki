@@ -5,7 +5,11 @@ The WteDataModel-instances created by the WteModelService are responsible for re
 ## Document generation
 ![Document generation](https://github.com/ofreivogel/wte4j/blob/master/doc/images/GenerateDocument.png)
 
-Um ein bestimmtes Dokument zu generieren wird zuerst im Repository die passende Vorlage (Template-Instanz) gesucht. Der Vorlage werden die Daten übergeben, welche den Inhalt definieren. Die Vorlage übergibt die Daten dem WteModelService. Dieser verarbeitet die Daten und kappselt sie in einem WteDataModel. Die Vorlage füllt dann ihre dynamischen Inhalte mit den Werten aus dem Modell ab und formatiert diese entsprechend. Für die Formatierung fragt die Vorlage die FormatterFactory nach passenden Formatter-Instanzen. (Siehe auch Eigene Formatter)
+To generate a specific document wte4j first looks up the correct template-instance in the repository.
+After that data will be added to the template. The template transfers the data in the third step to the WteModelService. The WteModelService encapsulates the recieved data in a WteDataModel. The Template fills the dynamic content into the template and adds the defined formats. The correct formats asks the template the FormatterFactory for matching Formatter-instances (checkout [[Own Formatters | https://github.com/ofreivogel/wte4j/wiki/Own Formatters]] for more information)
+
+
+
 
 ## Creating a template
 ![Creating a template](https://github.com/ofreivogel/wte4j/blob/master/doc/images/CreateNewTemplate.png)
