@@ -17,7 +17,7 @@ Bei Projekten, welche mit Maven gebildet werden, wird wte4j mit folgender Abhän
 	<dependency>
 		<groupId>org.wte4j</groupId>
 		<artifactId>wte4j-core</artifactId>
-		<version>[Version]</version>
+		<version>Version</version>
 	</dependency>
 
 	<dependency>
