@@ -10,9 +10,8 @@ wte4j-admin needs a Servlet-3.0 compatible Servlet-Container.
 wte4j moduls are Maven artifacts. The simplest usage in a project is to access wte4j via Maven, all the dependencies are solved automatically by Maven.
 
 # Setup and configure
-## Hinzufügen der WTE4J und deren Abhängigkeiten zum Klassenpfad
-Bei Projekten, welche mit Maven gebildet werden, wird wte4j mit folgender Abhängigkeit hinzugefügt:
-     
+## Add wte4j and dependencies
+Within projects built with Maven you can add wte4j as follows:
 
     <dependencies>
       .....
