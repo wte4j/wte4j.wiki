@@ -66,37 +66,39 @@ In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j need
 The schema of the wte4j database you can find [[here | DB Schema]].
 
 # Setup Spring
-wte4j-core benötigt folgendes Setup:
+wte4j-core needs the following setup.
+
 ## Transaktionen und Persistenz
 Steuerung von Transaktionen erfolgt konfigurativ über Annotationen. Entsprechend muss Spring konfiguriert werden: 
-Transaktionshandling über Annotation muss aktiviert werden. (z.B durch Springs XML Konfiguration: <tx:annotation-driven />)
-Ein TransactionManager mit dem Qualifier „wte4j“ muss konfiguriert werden.
+* Transaktionshandling über Annotation muss aktiviert werden. (z.B durch Springs XML Konfiguration: `<tx:annotation-driven />`)
+* Ein TransactionManager mit dem Qualifier „wte4j“ muss konfiguriert werden.
 Genaues Setup hängt von der Anwendung und der Laufzeitumgebung in welcher wte4j integriert wird ab und muss der Spring Dokumentation entnommen werden.
+
 Hier ein Beispiel einer Konfiguration für den Betrieb von wte4j in einem Servlet-Container, wie Tomcat:
- <?xml version="1.0" encoding="UTF-8"?>
-<beans xmlns="http://www.springframework.org/schema/beans"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xmlns:tx="http://www.springframework.org/schema/tx"
-	....> 
-	<bean id=wte4jDataSource class="....">
-		....
-	</bean>
-
-	<bean id="entityManagerFactoryWte4j"
-		class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean" >
-		<property name="dataSource" ref="wte4jDataSource"/>
-		<property name="persistenceUnitName" value="wte4j-templates"></property>
-	</bean>
-
-	<bean id="transactionManager" 
-		class="org.springframework.orm.jpa.JpaTransactionManager">
-		<property name="entityManagerFactory" ref="entityManagerFactoryWte4j" />
+    <?xml version="1.0" encoding="UTF-8"?>
+    <beans xmlns="http://www.springframework.org/schema/beans"
+    	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    	xmlns:tx="http://www.springframework.org/schema/tx"
+    	....> 
+    	<bean id=wte4jDataSource class="....">
+    		....
+    	</bean>
+    
+    	<bean id="entityManagerFactoryWte4j"
+    		class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean" >
+    		<property name="dataSource" ref="wte4jDataSource"/>
+    		<property name="persistenceUnitName" value="wte4j-templates"></property>
+    	</bean>
+    
+    	<bean id="transactionManager" 
+    		class="org.springframework.orm.jpa.JpaTransactionManager">
+    		<property name="entityManagerFactory" ref="entityManagerFactoryWte4j" />
 		<qualifier value="wte4j"/>
-	</bean>
-
+    	</bean>
+    
 	
-	....
-</beans
+    	....
+    </beans
 
 ## Spring Beans von wte4j-core
 Die meisten Spring-Beans des Modules wte4j-core sind bereits in der im Modul vorhanden Spring-Konfiguration wte4j-core-application-context.xml vorkonfiguriert. Ein Import der Konfigurationsdatei in die Spring-Konfiguration der Client-Anwendung genügt. Hier das Beispiel in XML:
