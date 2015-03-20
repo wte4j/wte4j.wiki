@@ -68,11 +68,10 @@ The schema of the wte4j database you can find [[here | DB Schema]].
 # Setup Spring
 wte4j-core needs the following setup.
 
-## Transaktionen und Persistenz
-Steuerung von Transaktionen erfolgt konfigurativ über Annotationen. Entsprechend muss Spring konfiguriert werden: 
-* Transaktionshandling über Annotation muss aktiviert werden (z.B durch Springs XML Konfiguration: `<tx:annotation-driven />`).
-* Ein TransactionManager mit dem Qualifier „wte4j“ muss konfiguriert werden.
-Genaues Setup hängt von der Anwendung und der Laufzeitumgebung in welcher wte4j integriert wird ab und muss der Spring Dokumentation entnommen werden.
+## Transaction and persists
+The handling of transaction is done by annotations. The Spring Framework has to be configured for this purpose: 
+* Handling of transactions via annotations has to be activated (e.g. in Springs XML configuration: `<tx:annotation-driven />`).
+* A TransactionManager with the qualifier „wte4j“ has to be configured. The exact setup depends on the application and the runtime environment where wte4j runs. The exact configuration can be found in the Spring documentation.
 
 Hier ein Beispiel einer Konfiguration für den Betrieb von wte4j in einem Servlet-Container, wie Tomcat:
     
