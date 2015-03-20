@@ -1,5 +1,5 @@
 # Preconditions
-This manual is written for users with a minimal knowledge of the following frameworks and standards:
+This manual is written for users with a knowledge of the following frameworks and standards:
 ## Spring Framework 4.1
 wte4j is a Spring-component. The setup and the access to the component is handled via the Spring framework.
 ## JPA 2.0
