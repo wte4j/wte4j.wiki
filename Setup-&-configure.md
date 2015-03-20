@@ -49,7 +49,7 @@ Hier ein Beispiel wenn Hibernate als JPA-Provider verwendet wird:
     <persistence xmlns="http://java.sun.com/xml/ns/persistence" 
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                  xsi:schemaLocation="http://java.sun.com/xml/ns/persistence
-                                     http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"
+                  http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd"
                  version="1.0"> 
       <persistence-unit name="wte4j-templates">
         <provider>org.hibernate.ejb.HibernatePersistence</provider>
@@ -57,7 +57,8 @@ Hier ein Beispiel wenn Hibernate als JPA-Provider verwendet wird:
         <mapping-file>/META-INF/wte4j-mapping.xml</mapping-file>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
         <properties>
-          <property name="hibernate.dialect" value="org.hibernate.dialect.Oracle10gDialect" />
+          <property name="hibernate.dialect" 
+                    value="org.hibernate.dialect.Oracle10gDialect" />
         </properties>
       </persistence-unit>
     </persistence>	
