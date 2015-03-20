@@ -31,7 +31,7 @@ Within projects built with Maven you can add wte4j as follows:
 The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Setup JPA 2.0
-wte4j verwendet ein eigenes JPA Persistence-Unit mit dem Namen "wte4j-templates". Die Datei "persistence.xml" des Projektes in dem die WTE4J verwendet wird, muss entsprechend erweitert werden:
+wte4j uses its own JPA Persistence-Unit called "wte4j-templates". The file "persistence.xml" of the project within wte4j is used does need the statement below:
 
     <persistence ….>
     ....
