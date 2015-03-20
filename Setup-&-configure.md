@@ -63,4 +63,4 @@ In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j need
       </persistence-unit>
     </persistence>	
 
-The schema of the wte4j database you can find [[hier | DB Schema]]
+The schema of the wte4j database you can find [[here | DB Schema]].
