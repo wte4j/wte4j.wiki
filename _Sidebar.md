@@ -5,7 +5,7 @@
 **Installation**
 * [[First steps]]
 * [[Setup & configure]]
-** [[reconditions | https://github.com/ofreivogel/wte4j/wiki/Setup-%26-configure#preconditions]]
+* * [[preconditions | https://github.com/ofreivogel/wte4j/wiki/Setup-%26-configure#preconditions]]
 
 
 **Concept of wte4j**
