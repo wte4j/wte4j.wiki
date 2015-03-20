@@ -70,7 +70,7 @@ wte4j-core needs the following setup.
 
 ## Transaktionen und Persistenz
 Steuerung von Transaktionen erfolgt konfigurativ über Annotationen. Entsprechend muss Spring konfiguriert werden: 
-* Transaktionshandling über Annotation muss aktiviert werden. (z.B durch Springs XML Konfiguration: `<tx:annotation-driven />`)
+* Transaktionshandling über Annotation muss aktiviert werden (z.B durch Springs XML Konfiguration: `<tx:annotation-driven />`).
 * Ein TransactionManager mit dem Qualifier „wte4j“ muss konfiguriert werden.
 Genaues Setup hängt von der Anwendung und der Laufzeitumgebung in welcher wte4j integriert wird ab und muss der Spring Dokumentation entnommen werden.
 
