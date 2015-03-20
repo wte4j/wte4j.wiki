@@ -104,10 +104,10 @@ Die meisten Spring-Beans des Modules wte4j-core sind bereits in der im Modul vor
 Setup Wte4jModelService
 wte4j benötigt zur Laufzeit ein Bean vom Typ ch.born.wte4j.ModelService. Dieses Bean kapselt den Zugriff auf die Daten und verpackt diese in eine Form die wte4j verwenden kann. Dieses Bean kann selbst implementiert werden, oder es kann ein bereits existierende Implementierung verwendet werden. Folgende Implementationen sind im Module wte4j-core vorhanden:
 
-ch.born.wte4j.impl.service.SimpleDbViewModelService:
+    ch.born.wte4j.impl.service.SimpleDbViewModelService:
 Daten für die Dokumentengenerierung sind in einzelnen Views oder Tabellen vorhanden. Als Input für die Erstellung eines Dokuments wird eine ID übergeben, welche das Tupel in der Tabelle oder View identifiziert. Alle Spalten der View oder Tabelle können dann in das Dokument eingefügt werden.
 
-ch.born.wte4j.impl.service.FlatBeanModelService:
+    ch.born.wte4j.impl.service.FlatBeanModelService:
 Daten für ein Dokument werden mit einem Java-Bean mit einfachen Attributen (Strings, Zahlen und Datumsangaben) übergeben.
 
 
