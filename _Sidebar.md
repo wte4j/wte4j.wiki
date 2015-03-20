@@ -8,7 +8,7 @@
   * [[Preconditions | https://github.com/ofreivogel/wte4j/wiki/Setup-%26-configure#preconditions]]
   * [[Add wte4j and dependencies | https://github.com/ofreivogel/wte4j/wiki/Setup-%26-configure#add-wte4j-and-dependencies]]
   * [[Setup JPA 2.0 | https://github.com/ofreivogel/wte4j/wiki/Setup-&-configure#setup-jpa-20]]
-  * [[Setup Spring | https://github.com/ofreivogel/wte4j/wiki/Setup-&-configure#setup-Spring]]
+  * [[Setup Spring | https://github.com/ofreivogel/wte4j/wiki/Setup-&-configure#setup-spring]]
 * [[DB Schema]]
 
 
