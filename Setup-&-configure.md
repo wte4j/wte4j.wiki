@@ -46,15 +46,16 @@ wte4j verwendet ein eigenes JPA Persistence-Unit mit dem Namen "wte4j-templates"
 Im Mapping "wte4j-mapping.xml" sind alle Entities aufgelistet, welche die wte4j benötigt. Die restliche Konfiguration ist von der Anwendung und vom verwendeten JPA-Provider abhängig.
 Hier ein Beispiel wenn Hibernate als JPA-Provider verwendet wird:
 
-     <persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd" version="1.0"> 
-    <persistence-unit name="wte4j-templates">
-    <provider>org.hibernate.ejb.HibernatePersistence</provider>
-    <non-jta-data-source>java:comp/env/jdbc/wte4j</non-jta-data-source>
-    <mapping-file>/META-INF/wte4j-mapping.xml</mapping-file>
-    <exclude-unlisted-classes>true</exclude-unlisted-classes>
-    <properties>
-      <property name="hibernate.dialect" value="org.hibernate.dialect.Oracle10gDialect" />
-      </properties>
-    </persistence-unit>
+    <persistence xmlns="http://java.sun.com/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/persistence http://java.sun.com/xml/ns/persistence/persistence_1_0.xsd" version="1.0"> 
+      <persistence-unit name="wte4j-templates">
+        <provider>org.hibernate.ejb.HibernatePersistence</provider>
+        <non-jta-data-source>java:comp/env/jdbc/wte4j</non-jta-data-source>
+        <mapping-file>/META-INF/wte4j-mapping.xml</mapping-file>
+        <exclude-unlisted-classes>true</exclude-unlisted-classes>
+        <properties>
+          <property name="hibernate.dialect" value="org.hibernate.dialect.Oracle10gDialect" />
+        </properties>
+      </persistence-unit>
     </persistence>	
+
 Datenbank-Schema ist im Anhang dieses Dokuments enthalten.
