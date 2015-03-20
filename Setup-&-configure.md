@@ -44,8 +44,7 @@ wte4j uses its own JPA Persistence-Unit called "wte4j-templates". The file "pers
     ....
     </persistence>
 
-Im Mapping "wte4j-mapping.xml" sind alle Entities aufgelistet, welche die wte4j benötigt. Die restliche Konfiguration ist von der Anwendung und vom verwendeten JPA-Provider abhängig.
-Hier ein Beispiel wenn Hibernate als JPA-Provider verwendet wird:
+In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j needs. The rest of the configuration depends on the using application and their JPA-Provider. Below is an example if one uses Hibernate as JPA-Provider:
 
     <persistence xmlns="http://java.sun.com/xml/ns/persistence" 
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -64,4 +63,4 @@ Hier ein Beispiel wenn Hibernate als JPA-Provider verwendet wird:
       </persistence-unit>
     </persistence>	
 
-Datenbank-Schema ist im Anhang dieses Dokuments enthalten.
+???Datenbank-Schema ist im Anhang dieses Dokuments enthalten.???
