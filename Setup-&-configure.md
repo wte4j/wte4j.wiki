@@ -64,3 +64,50 @@ In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j need
     </persistence>	
 
 The schema of the wte4j database you can find [[here | DB Schema]].
+
+# Setup Spring
+wte4j-core benötigt folgendes Setup:
+## Transaktionen und Persistenz
+Steuerung von Transaktionen erfolgt konfigurativ über Annotationen. Entsprechend muss Spring konfiguriert werden: 
+Transaktionshandling über Annotation muss aktiviert werden. (z.B durch Springs XML Konfiguration: <tx:annotation-driven />)
+Ein TransactionManager mit dem Qualifier „wte4j“ muss konfiguriert werden.
+Genaues Setup hängt von der Anwendung und der Laufzeitumgebung in welcher wte4j integriert wird ab und muss der Spring Dokumentation entnommen werden.
+Hier ein Beispiel einer Konfiguration für den Betrieb von wte4j in einem Servlet-Container, wie Tomcat:
+ <?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:tx="http://www.springframework.org/schema/tx"
+	....> 
+	<bean id=wte4jDataSource class="....">
+		....
+	</bean>
+
+	<bean id="entityManagerFactoryWte4j"
+		class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean" >
+		<property name="dataSource" ref="wte4jDataSource"/>
+		<property name="persistenceUnitName" value="wte4j-templates"></property>
+	</bean>
+
+	<bean id="transactionManager" 
+		class="org.springframework.orm.jpa.JpaTransactionManager">
+		<property name="entityManagerFactory" ref="entityManagerFactoryWte4j" />
+		<qualifier value="wte4j"/>
+	</bean>
+
+	
+	....
+</beans
+
+## Spring Beans von wte4j-core
+Die meisten Spring-Beans des Modules wte4j-core sind bereits in der im Modul vorhanden Spring-Konfiguration wte4j-core-application-context.xml vorkonfiguriert. Ein Import der Konfigurationsdatei in die Spring-Konfiguration der Client-Anwendung genügt. Hier das Beispiel in XML:
+<import resource="classpath:/wte4j-core-application-context.xml"/>
+Setup Wte4jModelService
+wte4j benötigt zur Laufzeit ein Bean vom Typ ch.born.wte4j.ModelService. Dieses Bean kapselt den Zugriff auf die Daten und verpackt diese in eine Form die wte4j verwenden kann. Dieses Bean kann selbst implementiert werden, oder es kann ein bereits existierende Implementierung verwendet werden. Folgende Implementationen sind im Module wte4j-core vorhanden:
+
+ch.born.wte4j.impl.service.SimpleDbViewModelService:
+Daten für die Dokumentengenerierung sind in einzelnen Views oder Tabellen vorhanden. Als Input für die Erstellung eines Dokuments wird eine ID übergeben, welche das Tupel in der Tabelle oder View identifiziert. Alle Spalten der View oder Tabelle können dann in das Dokument eingefügt werden.
+
+ch.born.wte4j.impl.service.FlatBeanModelService:
+Daten für ein Dokument werden mit einem Java-Bean mit einfachen Attributen (Strings, Zahlen und Datumsangaben) übergeben.
+
+
