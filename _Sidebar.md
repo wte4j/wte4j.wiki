@@ -5,6 +5,7 @@
 **Installation**
 * [[First steps]]
 * [[Setup & configure]]
+** [[Setup-&-configure#preconditions]]
 
 
 **Concept of wte4j**
