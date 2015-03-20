@@ -73,7 +73,7 @@ The handling of transaction is done by annotations. The Spring Framework has to 
 * Handling of transactions via annotations has to be activated (e.g. in Springs XML configuration: `<tx:annotation-driven />`).
 * A TransactionManager with the qualifier „wte4j“ has to be configured. The exact setup depends on the application and the runtime environment where wte4j runs. The exact configuration can be found in the Spring documentation.
 
-Hier ein Beispiel einer Konfiguration für den Betrieb von wte4j in einem Servlet-Container, wie Tomcat:
+Below you can find an example how the configuration looks like when wte4j running in a serlvet container like Tomcat:
     
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" 
