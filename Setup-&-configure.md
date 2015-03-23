@@ -118,21 +118,13 @@ wte4j needs at runtime a bean of the type ch.born.wte4j.ModelService. This bean 
  <th>Description</th>
 </tr>
 <tr>
- <td>ch.born.wte4j.impl.service.SimpleDbViewModelService</td>
+ <td>ch.born.wte4j.impl.service
+     .SimpleDbViewModelService</td>
  <td>The data for the document generation are in view or tables in the database. As input for the document generation an ID is transfered which the key/value pair in the view or table identifies. All columns of a view or table can now be put into the document.</td>
 </tr>
 <tr>
- <td>ch.born.wte4j.impl.service.FlatBeanModelService</td>
+ <td>ch.born.wte4j.impl.service
+     .FlatBeanModelService</td>
  <td>The data for a document is passed to a Java-Bean with simple attributes (string, numbers and dates).</td>
 </tr>
-</table>   
-
-
-
-
- 
-
-
-
-    
-
+</table>
