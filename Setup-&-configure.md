@@ -109,7 +109,7 @@ Most of the Spring-Beans the wte4j-core modules uses are already preconfigured i
 
     <import resource="classpath:/wte4j-core-application-context.xml"/>
 
-## Setup Wte4jModelService
+### Setup Wte4jModelService
 wte4j benötigt zur Laufzeit ein Bean vom Typ ch.born.wte4j.ModelService. Dieses Bean kapselt den Zugriff auf die Daten und verpackt diese in eine Form die wte4j verwenden kann. Dieses Bean kann selbst implementiert werden, oder es kann ein bereits existierende Implementierung verwendet werden. Folgende Implementationen sind im Module wte4j-core vorhanden:
 
     ch.born.wte4j.impl.service.SimpleDbViewModelService:
