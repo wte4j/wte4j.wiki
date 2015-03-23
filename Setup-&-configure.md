@@ -85,9 +85,11 @@ Below you can find an example how the configuration looks like when wte4j runnin
     	</bean>
     
     	<bean id="entityManagerFactoryWte4j"
-    		class="org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean" >
+    		class="org.springframework.orm.jpa
+                          .LocalContainerEntityManagerFactoryBean" >
     		<property name="dataSource" ref="wte4jDataSource"/>
-    		<property name="persistenceUnitName" value="wte4j-templates"></property>
+    		<property name="persistenceUnitName" value="wte4j-templates">
+                </property>
     	</bean>
     
     	<bean id="transactionManager" 
