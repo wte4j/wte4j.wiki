@@ -41,7 +41,7 @@ Fügen sie auf der Seite ihrer Webanwendung auf der das Wte4j-Admin GUI angezeig
      <div id=“wte4j-admin“>
 
 Genau in diesem <div>-Tag erscheint dann die Vorlagenverwaltung.
-Weiter müssen sie im <Head> der Seite folgende JavaScript-Datei hinzufügen: `Wte4jAdmin/Wte4jAdmin.nocache.js`. (Achtung: Bei absoluten Pfaden muss der Kontextpfad mit berücksichtigt werden) Hier ein Bsp.:
+Weiter müssen sie im <Head> der Seite folgende JavaScript-Datei hinzufügen: `Wte4jAdmin/Wte4jAdmin.nocache.js` (Achtung: Bei absoluten Pfaden muss der Kontextpfad mit berücksichtigt werden). Hier ein Bsp.:
 
     <script type="text/javascript" language="javascript" 
     	src="Wte4jAdmin/Wte4jAdmin.nocache.js"/>
