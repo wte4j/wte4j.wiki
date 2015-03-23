@@ -94,7 +94,8 @@ Below you can find an example how the configuration looks like when wte4j runnin
     
     	<bean id="transactionManager" 
     		class="org.springframework.orm.jpa.JpaTransactionManager">
-    		<property name="entityManagerFactory" ref="entityManagerFactoryWte4j" />
+    		<property name="entityManagerFactory" 
+                          ref="entityManagerFactoryWte4j" />
 		<qualifier value="wte4j"/>
     	</bean>
     
@@ -102,10 +103,11 @@ Below you can find an example how the configuration looks like when wte4j runnin
     	....
     </beans
 
-## Spring Beans von wte4j-core
-Die meisten Spring-Beans des Modules wte4j-core sind bereits in der im Modul vorhanden Spring-Konfiguration wte4j-core-application-context.xml vorkonfiguriert. Ein Import der Konfigurationsdatei in die Spring-Konfiguration der Client-Anwendung genügt. Hier das Beispiel in XML:
-<import resource="classpath:/wte4j-core-application-context.xml"/>
-Setup Wte4jModelService
+## Spring Beans
+Most of the Spring-Beans the wte4j-core modules uses are already preconfigured in the Spring-configuration of the module and you can find it in the wte4j-core-application-context.xml. An import of the config-file into the client application is the only thing needed. Below you find an example how this has to be done:
+    <import resource="classpath:/wte4j-core-application-context.xml"/>
+
+## Setup Wte4jModelService
 wte4j benötigt zur Laufzeit ein Bean vom Typ ch.born.wte4j.ModelService. Dieses Bean kapselt den Zugriff auf die Daten und verpackt diese in eine Form die wte4j verwenden kann. Dieses Bean kann selbst implementiert werden, oder es kann ein bereits existierende Implementierung verwendet werden. Folgende Implementationen sind im Module wte4j-core vorhanden:
 
     ch.born.wte4j.impl.service.SimpleDbViewModelService:
