@@ -36,13 +36,13 @@ First of all you need to [[Setup & configure]] the wte4j-core. Additionally you 
      <import resource="classpath:/wte4j-admin-application-context.xml"/>
 
 # Step 3
-On your webside where you want the wte4j-admin GUI to be shown, add <div>-tag with the id "wte4j-admin":
+On your webside where you want the wte4j-admin GUI to be shown, add `<div>`-tag with the id "wte4j-admin":
 
      <div id=“wte4j-admin“>
 
-At the position of this <div>-tag the wte4j-admin GUI appears.
+At the position of this `<div>`-tag the wte4j-admin GUI appears.
 
-Furthermore you have to add "Wte4jAdmin/Wte4jAdmin.nocache.js" in <Head>-Tag of your webside:
+Furthermore you have to add "Wte4jAdmin/Wte4jAdmin.nocache.js" in `<Head>`-tag of your webside:
 
     <script type="text/javascript" language="javascript" 
     	src="Wte4jAdmin/Wte4jAdmin.nocache.js"/>
