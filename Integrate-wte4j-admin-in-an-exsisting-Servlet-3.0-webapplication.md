@@ -31,19 +31,20 @@ If your web application is already a Maven project you simply have to add the fo
 The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Step 2
-Als erstes müssen alle Schritte beschrieben in Kap. „Setup und Konfiguration wte4j-core“ ausgeführt werden. Zusätzlich muss noch die Spring-Konfiguration wte4j-admin-application-context.xml importiert werden. Zum Beispiel mit:
+First of all you need to [[Setup & configure]] the wte4j-core. Additionally you have to import wte4j-admin-application-context.xml into your Spring configuration. Excample is shown below:
 
      <import resource="classpath:/wte4j-admin-application-context.xml"/>
 
 # Step 3
-Fügen sie auf der Seite ihrer Webanwendung auf der das Wte4j-Admin GUI angezeigt werden soll ein <div>-Element mit der id “ wte4j-admin“ hinzu:
+On your webside where you want the wte4j-admin GUI to be shown, add <div>-tag with the id "wte4j-admin":
 
      <div id=“wte4j-admin“>
 
-Genau in diesem <div>-Tag erscheint dann die Vorlagenverwaltung.
-Weiter müssen sie im <Head> der Seite folgende JavaScript-Datei hinzufügen: `Wte4jAdmin/Wte4jAdmin.nocache.js` (Achtung: Bei absoluten Pfaden muss der Kontextpfad mit berücksichtigt werden). Hier ein Bsp.:
+At the position of this <div>-tag the wte4j-admin GUI appears.
+
+Furthermore you have to add "Wte4jAdmin/Wte4jAdmin.nocache.js" in <Head>-Tag of your webside:
 
     <script type="text/javascript" language="javascript" 
     	src="Wte4jAdmin/Wte4jAdmin.nocache.js"/>
 
-Styling kann durch überschreiben von CSS-Klassen der entsprechenden GUI-Elemente durchgeführt werden. Es stehen für alle Elemente des GUIs CSS-Klassen zur Verfügung.
+The styling can be done by overwriting the CSS classes of the corresponding GUI elements. For all the elements of the GUI corresponding CSS classes are provided.
