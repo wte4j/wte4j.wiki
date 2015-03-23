@@ -112,10 +112,27 @@ Most of the Spring-Beans the wte4j-core modules uses are already preconfigured i
 ### Setup Wte4jModelService
 wte4j needs at runtime a bean of the type ch.born.wte4j.ModelService. This bean encapsulates the access on the data and transforms it into a form wte4j can use. This bean can be selfimplemented or you can use the exisiting implementation. The implementation below exists already:
 
-    ch.born.wte4j.impl.service.SimpleDbViewModelService
+<table>
+<tr>
+ <th>Name</th>
+ <th>Description</th>
+</tr>
+<tr>
+ <td>ch.born.wte4j.impl.service.SimpleDbViewModelService</td>
+ <td>The data for the document generation are in view or tables in the database. As input for the document generation an ID is transfered which the key/value pair in the view or table identifies. All columns of a view or table can now be put into the document.</td>
+</tr>
+<tr>
+ <td>ch.born.wte4j.impl.service.FlatBeanModelService</td>
+ <td>The data for a document is passed to a Java-Bean with simple attributes (string, numbers and dates).</td>
+</tr>
+</table>   
 
-The data for the document generation are in view or tables in the database. As input for the document generation an ID is transfered which the key/value pair in the view or table identifies. All columns of a view or table can now be put into the document.
 
-    ch.born.wte4j.impl.service.FlatBeanModelService
 
-The data for a document is passed to a Java-Bean with simple attributes (string, numbers and dates).
+
+ 
+
+
+
+    
+
