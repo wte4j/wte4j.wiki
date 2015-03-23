@@ -8,3 +8,5 @@ If you have any questions about the wte4j usage or want to share some informatio
 wte4j community, please go to one of the following places:
 
 * 
+
+The wte4j and all content of this wiki are under the following [LICENCE](https://github.com/ofreivogel/wte4j/blob/master/LICENSE)
