@@ -9,4 +9,4 @@ wte4j community, please go to one of the following places:
 
 * 
 
-The wte4j and all content of this wiki are under the following [LICENCE](https://github.com/ofreivogel/wte4j/blob/master/LICENSE).
+The wte4j and all content of this wiki are under the following [LICENSE](https://github.com/ofreivogel/wte4j/blob/master/LICENSE).
