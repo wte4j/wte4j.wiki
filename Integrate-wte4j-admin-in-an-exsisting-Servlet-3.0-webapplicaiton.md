@@ -1,12 +1,11 @@
 # Übersicht
-wte4j-admin steht als Web-Fragment gemäss Servlet 3.0 Spezifikation zur Verfügung.
+wte4j-admin steht als Web-Fragment gemäss Servlet 3.0 Spezifikation zur Verfügung. Hier die nötigen Schritte zur Integration des Moduls in eine Webanwendung.
 
-1. Hier die nötigen Schritte zur Integration des Moduls in eine Webanwendung.
-2. Hinzufügen des wte4j-admin-webfragment.jar zur Webanwendung
-3. Registrieren der Spring-Beans von wte4j im Spring Kontext der Anwendung.
+1. Hinzufügen des wte4j-admin-webfragment.jar zur Webanwendung
+2. Registrieren der Spring-Beans von wte4j im Spring Kontext der Anwendung.
+3. Das wte4j-admin GUI in einer Seite der Anwendung einbinden.
 
-Das wte4j-admin GUI in einer Seite der Anwendung einbinden.
-Details zu den einzelnen Schritten
+# Details zu den einzelnen Schritten
 
 ## Schritt 1
 Ist die Webanwendung ein Maven Projekt müssen nur folgende Artefakte als Abhängigkeiten definiert werden:
