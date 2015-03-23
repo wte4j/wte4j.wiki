@@ -5,18 +5,18 @@
 </tr>
 <tr>
  <td>Content Control</td>
- <td>Placeholder for dynamic content in a Word Open XML Document</td>
+ <td>Placeholder for dynamic content in a Word Open XML document</td>
 </tr>
 <tr>
  <td>Document</td>
- <td>A document has a name which the form of a document references and identifies. Furthermore normally a document as a language (e.g. delivery note, licence to keep wild animals, order confirmation, final report of a project and so on</td>
+ <td>A document has a name and a language which describe and identify its format (e.g. delivery note, licence to keep wild animals, order confirmation, final report of a project and so on).</td>
 </tr>
 <tr>
  <td>Data model</td>
- <td>Structure of the data for a document based on a didicated template.</td>
+ <td>Structure of the data that a template can contain.</td>
 </tr>
 <tr>
  <td>Base template</td>
- <td>The base template is the Word template what is create by the wte4j based on the defined data model.</td>
+ <td>A basic Word template that is created by the wte4j based on the defined data model.</td>
 </tr>
 </table>
