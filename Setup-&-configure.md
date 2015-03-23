@@ -1,13 +1,13 @@
 # Preconditions
-This manual is written for users with a knowledge of the following frameworks and standards:
+This manual is written for users with knowledge of the following frameworks and standards:
 ## Spring Framework 4.1
-wte4j is a Spring-component. The setup and the access to the component is handled via the Spring framework.
+Wte4j is a Spring component. The setup and the access to the component is handled via the Spring framework.
 ## JPA 2.0
-The access to the saved templates is handled via JPA 2.0
+The access to the saved templates is handled via JPA 2.0.
 ## Servlet 3.0
-wte4j-admin needs a Servlet-3.0 compatible Servlet-Container.
+Wte4j-admin needs a Servlet-3.0 compatible Servlet container.
 ## Maven 3.X
-wte4j moduls are Maven artifacts. The simplest usage in a project is to access wte4j via Maven, all the dependencies are solved automatically by Maven.
+Wte4j modules are Maven artifacts. The simplest usage in a project is to access wte4j via Maven so that all the dependencies are solved automatically.
 
 # Add wte4j and dependencies
 Within projects built with Maven you can add wte4j as follows:
@@ -28,23 +28,23 @@ Within projects built with Maven you can add wte4j as follows:
       ....
     <dependencies>
      
-The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
+The wte4j uses SLF4J as logging Framework. Depending on the logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Setup JPA 2.0
-wte4j uses its own JPA Persistence-Unit called "wte4j-templates". The file "persistence.xml" of the project within wte4j is used does need the statement below:
+Wte4j uses its own JPA Persistence-Unit called "wte4j-templates". The file "persistence.xml" of your project must contain the statement below:
 
-    <persistence ….>
-    ....
+    <persistence>
+    ...
       <persistence-unit name="wte4j-templates">
-      .....
+      ...
       <mapping-file>/META-INF/wte4j-mapping.xml</mapping-file>
       <exclude-unlisted-classes>true</exclude-unlisted-classes>
-      .....
+      ...
       </persistence-unit>
-    ....
+    ...
     </persistence>
 
-In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j needs. The rest of the configuration depends on the using application and their JPA-Provider. Below is an example if one uses Hibernate as JPA-Provider:
+The mapping-file "wte4j-mapping.xml" lists all the entities needed by wte4j. The rest of the configuration depends on your application and its JPA-Provider. Below is an example if one uses Hibernate as JPA-Provider:
 
     <persistence xmlns="http://java.sun.com/xml/ns/persistence" 
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -66,14 +66,14 @@ In the mapping-file "wte4j-mapping.xml" are all entities listed which wte4j need
 The schema of the wte4j database you can find [[here | DB Schema]].
 
 # Setup Spring
-wte4j-core needs the following setup.
+Wte4j-core needs the following setup.
 
-## Transaction and persists
-The handling of transaction is done by annotations. The Spring Framework has to be configured for this purpose: 
-* Handling of transactions via annotations has to be activated (e.g. in Springs XML configuration: `<tx:annotation-driven />`).
-* A TransactionManager with the qualifier „wte4j“ has to be configured. The exact setup depends on the application and the runtime environment where wte4j runs. The exact configuration can be found in the Spring documentation.
+## Transaction and persistence
+The handling of transaction is done using annotations. The Spring Framework has to be configured for this purpose: 
+* Handling of transactions via annotations has to be activated (e.g. in Spring's XML configuration: `<tx:annotation-driven />`).
+* A TransactionManager with the qualifier „wte4j“ has to be configured. The exact setup depends on the application and the runtime environment where wte4j runs. The configuration can be found in the Spring documentation.
 
-Below you can find an example how the configuration looks like when wte4j running in a serlvet container like Tomcat:
+Below you can find an example how the configuration looks like with wte4j running in a serlvet container like Tomcat:
     
     <?xml version="1.0" encoding="UTF-8"?>
     <beans xmlns="http://www.springframework.org/schema/beans" 
@@ -104,13 +104,13 @@ Below you can find an example how the configuration looks like when wte4j runnin
     </beans
 
 ## Spring Beans
-Most of the Spring-Beans the wte4j-core modules uses are already preconfigured in the Spring-configuration of the module and you can find it in the wte4j-core-application-context.xml. An import of the config-file into the client application is the only thing needed. Below you find an example how this has to be done:
+Most of the Spring beans the wte4j-core modules uses are already preconfigured in the Spring-configuration of the module and you can find it in the wte4j-core-application-context.xml. An import of the config-file into the client application is the only thing needed. Below you find an example how this has to be done:
 
 
     <import resource="classpath:/wte4j-core-application-context.xml"/>
 
 ### Setup Wte4jModelService
-wte4j needs at runtime a bean of the type ch.born.wte4j.ModelService. This bean encapsulates the access on the data and transforms it into a form wte4j can use. This bean can be selfimplemented or you can use the exisiting implementation. The implementation below exists already:
+Wte4j needs a bean of the type org.wte4j.ModelService at runtime. This bean provides access to the data and transforms it into a form wte4j can use. You can either create it or use the existing implementation:
 
 <table>
 <tr>
@@ -118,12 +118,12 @@ wte4j needs at runtime a bean of the type ch.born.wte4j.ModelService. This bean 
  <th>Description</th>
 </tr>
 <tr>
- <td>ch.born.wte4j.impl.service
+ <td>org.wte4j.impl.service
      .SimpleDbViewModelService</td>
  <td>The data for the document generation are in view or tables in the database. As input for the document generation an ID is transfered which the key/value pair in the view or table identifies. All columns of a view or table can now be put into the document.</td>
 </tr>
 <tr>
- <td>ch.born.wte4j.impl.service
+ <td>org.wte4j.impl.service
      .FlatBeanModelService</td>
  <td>The data for a document is passed to a Java-Bean with simple attributes (string, numbers and dates).</td>
 </tr>
