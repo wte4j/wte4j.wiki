@@ -114,7 +114,7 @@ wte4j needs at runtime a bean of the type ch.born.wte4j.ModelService. This bean 
 
 <table>
 <tr>
- <th>Name</th>
+ <th>Class</th>
  <th>Description</th>
 </tr>
 <tr>
