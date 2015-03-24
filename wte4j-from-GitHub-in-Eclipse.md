@@ -16,9 +16,11 @@ Step 2: Create your local repository (git clone)
 
 To do it from within Eclipse: 
 Open the git perspective (Window > Open Perspective > Other > Git). Click "Clone a Git Repository", select GitHub and search for wte4j and select wte4j/wte4j or your fork:
+
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/clone-repo-01.png)
 
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/clone-repo-02.png)
+
 Or select URI and enter the Uri from your fork: e.g.: git@github.com:ofreivogel/wte4j.git
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/clone-repo-03.png)
 
