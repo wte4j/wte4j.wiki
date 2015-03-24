@@ -1,9 +1,9 @@
 # Overview
 The wte4j-admin module is provided as a web fragment in the sense of the servlet 3.0 specification. Below you find the required steps to integrate wte4j-admin into your web application:
 
-1. Adding the wte4j-admin-webfragment.jar to your web application.
+1. Import the wte4j-admin-webfragment jar into your web application.
 2. Register the Spring beans of wte4j in the Spring context of your application.
-3. Add wte4j-admin GUI in one of your websides of your application.
+3. Add wte4j-admin GUI in one of the websites of your application.
 
 A detail description of each step you find below.
 
