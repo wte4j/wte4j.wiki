@@ -19,4 +19,4 @@
 * [[Own Formatters]]
 
 **Collaborate**
-[[wte4j-from-GitHub-in-Eclipse]]
+*[[Setup wte4j in Eclipse|wte4j-from-GitHub-in-Eclipse]]
