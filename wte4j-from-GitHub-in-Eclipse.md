@@ -4,11 +4,11 @@ First you need a Eclipse for Java EE (current version is eclipse luna) with the 
 * eGit: http://download.eclipse.org/egit/updates
 * GitHub eclipse integration: http://download.eclipse.org/egit/github/updates
 * Google plugin [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
-* Optional: Spring IDE (Install it from eclipse market place)
+* optional: Spring IDE (Install it from eclipse market place)
 
 With GitHub there a two ways to checkout the project: cloning and forking. Cloning gives you a copy of the source code you can work on, but without more, no easy way to contribute changes back. Forking sets you up with the source code, and makes it easy to contribute changes back.
 
-If you think you might be making changes to the docx4j source code, you’re probably best to create a fork on GitHub right from the start.
+If you think you might be making changes to the wte4j source code, you’re probably best to create a fork on GitHub right from the start.
 
 Step 1 (optional, but recommended): To create a fork, log in to GitHub, visit https://github.com/wte4j/wte4j then press the “Fork” button.
 
