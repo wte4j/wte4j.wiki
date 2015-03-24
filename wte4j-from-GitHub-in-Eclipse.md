@@ -1,10 +1,10 @@
 # Checkout Source form GitHub with eclipse
 First you need a Eclipse for Java EE (current version is eclipse luna) with the following plugins installed:
-* m2eclipse (Install it from eclipse market place)
-* eGit: http://download.eclipse.org/egit/updates
-* GitHub eclipse integration: http://download.eclipse.org/egit/github/updates
-* Google plugin [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
-* optional: Spring IDE (Install it from eclipse market place)
+* **m2eclipse** (Install it from eclipse market place)
+* **eGit**: http://download.eclipse.org/egit/updates
+* **GitHub eclipse integration**: http://download.eclipse.org/egit/github/updates
+* **Google plugin** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
+* optional: **Spring IDE** (Install it from eclipse market place)
 
 With GitHub there a two ways to checkout the project: cloning and forking. Cloning gives you a copy of the source code you can work on, but without more, no easy way to contribute changes back. Forking sets you up with the source code, and makes it easy to contribute changes back.
 
