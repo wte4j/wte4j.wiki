@@ -1,4 +1,4 @@
-![Componentdiagramm](https://github.com/ofreivogel/wte4j/blob/master/doc/images/Components.png)
+![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/Components.png)
 <table>
 <tr>
 <th>Name</th>
