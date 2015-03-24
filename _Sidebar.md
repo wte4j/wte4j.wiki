@@ -18,5 +18,5 @@
 * [[Handle templates | Wordtemplates]]
 * [[Own Formatters]]
 
-**Colaborate**
-[[Setup wte4j in elipse |[https://github.com/wte4j/wte4j/wiki/wte4j-from-GitHub-in-Eclipse]]
+**Collaborate**
+[[wte4j-from-GitHub-in-Eclipse]]
