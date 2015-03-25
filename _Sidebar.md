@@ -17,7 +17,7 @@
 * [[Templates & dynamic content | Templates and dynamic content]]
 * [[Handle templates]]
 
-** For developers**
+**For developers**
 * [[For developers]]
 * [[Own Formatters]]
 
