@@ -6,6 +6,8 @@ First you need a Eclipse for Java EE (current version is eclipse luna) with the 
 * **Google plugin** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
 * optional: **Spring IDE** (Install it from eclipse market place)
 
+Make sure eclipse has a JDK 7 registered and not only a jre. (Window > Preferences > Java > installed JREs)
+
 With GitHub there a two ways to checkout the project: cloning and forking. Cloning gives you a copy of the source code you can work on, but without more, no easy way to contribute changes back. Forking sets you up with the source code, and makes it easy to contribute changes back.
 
 If you think you might be making changes to the wte4j source code, you’re probably best to create a fork on GitHub right from the start.
@@ -36,13 +38,18 @@ Eclipse will ask you how to handle the unknown openjpa-maven-plugin. Set the sta
 Click "Finish".
 
 ## Setup gwt in wte4j-admin
-First run a maven clean and maven install tasks in eclipse. Then right click on the wte4j-admin module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
+First run a maven clean and maven install tasks in eclipse and refresh the projects. Then right click on the wte4j-admin module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
 
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-01.png)
 
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
 
-select
+Now we should compile the gwt part: right click on the wte4j-admin project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin/target/gwtWebAppDirectory.
+
+Now you can deploy wte4j-admin in a Servlet-Container like Tomcat 7 form within eclipse.  
+
+
+
 
 
 
