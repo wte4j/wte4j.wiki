@@ -18,7 +18,7 @@
 * [[Handle templates]]
 
 **For developers**
-* [[For developers]]
+* [[Usage of the API]]
 * [[Own Formatters]]
 
 **Collaborate**
