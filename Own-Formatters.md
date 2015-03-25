@@ -1,4 +1,4 @@
-Formatters convert Java objects into text. If there is no a Formatter defined for an object the `toString()` method is called. Wte4j has already Formatters defined for numbers, dates and timevalues. Furthermore the wte4j offers the possibility to add your own Formatters. An example you can find below:
+A Formatter converts Java objects into text. If there is no a Formatter defined for an object the `toString()` method is called. Wte4j has already Formatters defined for numbers, dates and timevalues. Furthermore the wte4j offers the possibility to add your own Formatters. An example you can find below:
 
     1.	@FormatterName("currency")
     2.	@DefaultFormatter({ java.lang.Long.class })
