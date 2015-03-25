@@ -38,73 +38,27 @@ short, medium, long are predefined date and time formats by Microsoft Word. Furt
     format:customDateTime([pattern])
     format:number(fractionDigits, groupThousends)
 
-### Textformatierungen
-Content Controls can use textformats like **bold**, _italic_, <font colour="#00FF00">color</font> usw. like every other text in Microsoft Word document. This formats will also be used for the document genereation.
+### Format text
+Content Controls can use text formats like **bold**, _italic_, color usw. like every other text in Microsoft Word document. This formats will also be used for the document generation.
 
-### Platzhalter nach der Dokumentengenerierung
-Die Content Controls werden nicht entfernt sondern nur deren Inhalt ersetzt. Dabei wird die Darstellung der Elemente angepasst und das Attribut Show as wird auf Bounding Box gesetzt. Dadurch bleibt die Konfiguration erhalten, aber die Platzhalter-Markierungen sind verborgen und der eingefügte Inhalt wird als normaler Text dargestellt.
+### Content-controls after document generation
+The content-controls are not replace by the dynamic content. There is only a change in the way they are displayed by setting the attribute "show" to "Bounding Box". Based on that fact the configuration of the content-control still exists only the content-controls marker are hidden and the dynamic content is displayed as simple text.
 
-# Vorlagen verwalten
-wte4j bietet ein GUI zur Verwaltung der gespeicherten Vorlagen. Die Vorlagen werden in einer Tabelle dargestellt. Es wird der Name des Dokuments, das Änderungsdatum, der Bearbeiter/Author und falls gesperrt der sperrende Benutzer angezeigt. Zudem steht ein Button zur Verfügung, welches ein Kontextmenü öffnet.
+# Manage templates
+The wte4j admin GUI is used to manage the persistent templates. All templates are displayed in a table. You can see the name of the template, the date of the last change, the last editor/author and if the template is locked for editing the username who is locking the template. And in the last column you have the button to get a menu for all the actions you have to manipulate the templates.
 
 ![Admin UI](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-admin-UI.png)
  
-## Aktionen des Kontextmenüs
+## Functions on a template
 
 ![Contextmenu](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-admin-UI_contextmenu.png)
  
-**Download Template:** Mit dieser Funktion kann die aktuelle Vorlage herunter geladen und bearbeitet werden.
+**Download Template:** downloads the active template to your local machine. 
 
-**Update Template:** Hier kann eine angepasste Vorlage ausgewählt und gespeichert werden. Wenn die Vorlage durch einen anderen Benutzer gesperrt ist, ist dies nicht möglich.
+**Update Template:** updates the existing template. If the template is locked by another user, there will be an exception displayed.
 
-**Lock Tempalte:** Sperrt ein Dokument für andere Benutzer.
+**Lock Tempalte:** locks a template for edit. Only the user who locked the template can now edit and also unlock it.
 
-**Unlock Tempalte:** Gibt ein gesperrtes Dokument wieder frei.
+**Unlock Tempalte:** unlocks a template.
 
-**Delete Template:** Löscht eine Vorlage nach Bestätigung.
-
-# Userguide für Entwickler
-
-## Verwendung der API
-
-### Zugriff auf wte4j
-
-Zugriff auf die Funktionen der Engine erfolgt über das Interface ch.born.wte.TemplateEngine. Da die Engine eine normale Spring-Bean mit der ID „wordTemplateEngine“ ist, erfolgt der Zugriff auf die Engine über die in Spring üblichen Arten:
-
-Injection:
-
-    @Autowired
-    private TemplateEngine wte4j;
-
-Via Spring-Applicationcontext:
-
-    TemplateEngine wte4j=context.getBean(TemplateEngine.class);
-
-### Erstellen einer Vorlage
-
-    TemplateBuilder<Foo> builder = wte4j.getTemplateBuilder(Foo.class);
-    Template<Integer> template = builder.setDocumentName(documentName)
-    		.setLanguage(language)
-    		.setAuthor(new User(userId,displayName))
-    		.build();
-
-### Speichern einer Vorlage
-
-    Template<Foo> template = ....
-    ....
-    TemplateRepository repository = wte4j.getTemplateRepository();
-    template = repository.persist(template);
-
-### Generieren von Dokumenten aus einer Vorlage
-
-    Foo data = ....
-    String templateName = "foo"
-    String language= = "de"
-    TemplateRepository repository = wte4j.getTemplateRepository();
-    Template<Model> template= repository.getTemplate(templateName, 
-    		language, Foo.class);
-    File generated = new File(“generated.docx”);
-    template.toDocument(data, generated);
-    //OR
-    OutputStream out =...
-    Template.toDocument(data, out);
+**Delete Template:** deletes a template after confirming.
