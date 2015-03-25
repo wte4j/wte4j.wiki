@@ -13,7 +13,7 @@ Spring-Applicationcontext:
 # Create a template
 
     TemplateBuilder<Foo> builder = wte4j.getTemplateBuilder(Foo.class);
-    Template<Integer> template = builder.setDocumentName(documentName)
+    Template<Foo> template = builder.setDocumentName(documentName)
     		.setLanguage(language)
     		.setAuthor(new User(userId,displayName))
     		.build();
@@ -28,7 +28,7 @@ Spring-Applicationcontext:
 # Generate documents based on a template
 
     Foo data = ....
-    String templateName = "foo"
+    String templateName = "bar"
     String language= = "de"
     TemplateRepository repository = wte4j.getTemplateRepository();
     Template<Model> template= repository.getTemplate(templateName, 
