@@ -1,5 +1,4 @@
-Formatter übernehmen die Konvertierung von Java-Objekten zu Text. Wenn für ein Objekt kein Formatter definiert ist, wird die Methode toString() verwendet.
-Die wte4j bietet bereits Formatter für Zahlen, Datum und Zeitwerten. Und bietet die Möglichkeit neue Formatter zu erstellen. Hier ein Bsp.:
+Formatters convert Java objects into text. If there is no a Formatter defined for an object the `toString()` method is called. Wte4j has already Formatters defined for numbers, dates and timevalues. Furthermore the wte4j offers the possibility to add your own Formatters. An example you can find below:
 
     1.	@FormatterName("currency")
     2.	@DefaultFormatter({ java.lang.Long.class })
@@ -24,25 +23,23 @@ Die wte4j bietet bereits Formatter für Zahlen, Datum und Zeitwerten. Und bietet
 </tr>
 <tr>
  <td>1</td>
- <td>Die Annotation @FormatterName definiert den Namen des Formatters. Im Template steht der Formatter unter diesem Namen zur Verfügung: format:currency referenziert werden.</td>
+ <td>The annotation @FormatterName defines the name of the Formatters. In a template you can use the Formatter with that name (e.g. format:currency)</td>
 </tr>
 <tr>
  <td>2</td>
- <td>@DefaultFormatter definiert den Formatter als Standard für einen gegebenen Typ. Dieser Formatter wird genommen, wenn in einem Content-Control kein Formatter definiert wird. Diese Annotation ist optional. Ein Formatter muss nicht als Default-Formatter definiert werden.</td>
+ <td>@DefaultFormatter defines the Formatter the default. This Formatter will be used if a content-control has no Formatter set. This annotation is optional. A Formatter doesn't have to be defined as a default-Formatter.</td>
 </tr>
 <tr>
  <td>4</td>
- <td>Ein Formatter annotiert mit @DefaultFormatter muss ein Default-Constructor haben.</td>
+ <td>A Formatter annotated with @DefaultFormatter must have a default-Constructor.</td>
 </tr>
 <tr>
  <td>7</td>
- <td>Soll ein Formatter in einer Vorlage mit Parameter konfiguriert werden können, muss ein passender Constructor existieren. Im Template führt format:long(Fr) zum Aufruf von diesem Consturctor Strings, Enumerationen, Zahlen und Booleans werden als Parameter unterstützt.</td>
+ <td>If a Formatter supports the use of parameter you have to implement a corresponding constructor. In the template the call `format:long(Fr)` results in a call of the consturctor with a String as a parameter. Strings, Enumerations, Integers and Booleans are supported as parameter values.</td>
 </tr>
 <tr>
  <td>10</td>
- <td>Diese Methode wird von der Engine aufgerufen um ein Objekt in Text umzuwandeln.
-Der Formatter muss in der FormatterRegistry mit registerClass(formatterClass) registriert werden, bevor er in den Vorlagen verwendet werden kann. FormatterRegistry ist eine Spring-Bean.
-</td>
+ <td>The method format() is called by the wte4j to transform an object into text. The Formatter has to be registerd in the FormatterRegistry by calling the registerClass(formatterClass) method before using in a template. The FormatterRegistry is a Spring-Bean.</td>
 </tr>
 </table>
 	
