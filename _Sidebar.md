@@ -2,6 +2,11 @@
 * [[Home]]
 * [[Glossary]]
 
+**Basic information**
+* [[Most important components | The most important components]]
+* [[Templates & dynamic content | Templates and dynamic content]]
+* [[Handle templates]]
+
 **Installation**
 * [[First steps]]
 * [[Setup & configure]]
@@ -11,11 +16,6 @@
   * [[Setup Spring | https://github.com/wte4j/wte4j/wiki/Setup-&-configure#setup-spring]]
 * [[Integrate wte4j-admin | https://github.com/wte4j/wte4j/wiki/Integrate-wte4j-admin-in-an-exsisting-Servlet-3.0-webapplication]]
 * [[DB Schema]]
-
-**Basic information**
-* [[Most important components | The most important components]]
-* [[Templates & dynamic content | Templates and dynamic content]]
-* [[Handle templates]]
 
 **For developers**
 * [[Usage of the API]]
