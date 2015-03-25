@@ -16,6 +16,9 @@
 * [[Most important components | The most important components]]
 * [[Templates & dynamic content | Templates and dynamic content]]
 * [[Handle templates]]
+
+** For developers**
+* [[For developers]]
 * [[Own Formatters]]
 
 **Collaborate**
