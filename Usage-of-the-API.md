@@ -1,6 +1,4 @@
-# Usage of the API
-
-## Access wte4j
+# Access wte4j
 To access to the wte4j operations take place over the interface `ch.born.wte.TemplateEngine`. You can easy use the wte4j as a simple Spring-Bean with the ID „wordTemplateEngine“. The binding is done with Spring:
 
 Injection:
@@ -12,7 +10,7 @@ Spring-Applicationcontext:
 
     TemplateEngine wte4j=context.getBean(TemplateEngine.class);
 
-## Create a template
+# Create a template
 
     TemplateBuilder<Foo> builder = wte4j.getTemplateBuilder(Foo.class);
     Template<Integer> template = builder.setDocumentName(documentName)
@@ -20,14 +18,14 @@ Spring-Applicationcontext:
     		.setAuthor(new User(userId,displayName))
     		.build();
 
-## Save a template
+# Save a template
 
     Template<Foo> template = ....
     ....
     TemplateRepository repository = wte4j.getTemplateRepository();
     template = repository.persist(template);
 
-## Generate documents based on a template
+# Generate documents based on a template
 
     Foo data = ....
     String templateName = "foo"
