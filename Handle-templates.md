@@ -1,39 +1,44 @@
-# Eine neue Vorlage erstellen
-Die wte4j erstellt beim Anlegen einer neuen Vorlage basierend auf dem definierten Datenmodell eine Basisvorlage. Am einfachsten ist es diese Vorlage als Ausgangspunkt zu verwenden, denn in der Basisvorlage sind bereits alle Platzhalter für dynamische Inhalte angelegt. Die wte4j unterstützt nur die XML-Varianten der Word-Formate ab MS Office 2007.
+# Create a template
+The wte4j creates a base template based on the defined data model. The easiest way to start with a template is to take the base template and manipulate in Microsoft Word. The base template contains all content-controls for all the data elements in the data model. The wte4j supports only the XML based Microsoft Word formats of the versions of Microsoft Office 2007 and above.
 
-# Eine Vorlage bearbeiten
-## Platzhalter für Inhalte
-Ein Platzhalter für einzufügenden Inhalt, wird in einer Vorlage über ein Content-Control Element definiert. Content-Controls stehen ab Office 2007 zur Verfügung. Entsprechend können Vorlagen mit einem Word ab Office 2007 editiert werden. Hier ein Beispiel:
+# Edit a template
+## Placeholder for dynamic content
+A placeholder for dynamic content is a content-control in a template. Content-controls are supported by Microsoft Office 2007 and above. Based on that fact a template can simply be edited by Microsoft Word in the version of Microsoft Office 2007 and above. Below an example of a content-control:
 
 ![content-control](https://github.com/wte4j/wte4j/blob/master/doc/images/content-control.png)
  
-Damit in Word eigene Platzhalter erstellt werden können, muss das Menü Entwicklertools freigeschaltet werden. Dieses Menü kann unter Datei > Optionen > Menüband anpassen in Word freigeschaltet werden.
-Aktuell unterstützt die wte4j Plain-Text Content-Controls. Die Content-Controls dürfen im Hauptbereich als auch in den Kopf- oder Fusszeilen vorkommen. Sie können beliebig kopiert und an anderen Stellen in der Vorlage eingefügt werden.
-Der Inhalt wird über die Properties eines Content-Controls definiert:
+To create content-controls in Microsoft Word you have to activate the ribbon _Entwicklertools_. This ribbon can be found under _File > Options > Customize ribbon_.
+At this stage of development wte4j supports only plaintext content-controls. The content-controls are allowed to be in the main, header and footer parts of a Microsoft Word document. You can copy & paste and move them as much you like.
+
+The look and feel of the content is defined in the properties of a content-controls:
 
 ![content-control properties](https://github.com/wte4j/wte4j/blob/master/doc/images/content-control-properties.png)
  
-## Formatierung
-Durch eine format: Anweisung kann die Darstellung des eingefügten Inhalts verändert werden:
+## Format
+Through a `format:` instruction you can add pre- or selfdefined Formatters for the dynamic content:
 
-### Formatierung von Zahlen
-Zahlen in Templates können wie folgt formatiert werden:
-format:number([fractionDigits, Zahl)])
-format:number([fractionDigits, Zahl],[groupThousends,{true/false}])
-Mit fractionDigits wird die Anzahl Kommastellen definiert und mit groupThousends kann die Anzeige von 1000er-Gruppierung definiert werden.
+### Format Numbers
+Numbers in a template can be formatted as follows:
 
-### Formatierung von Datums- und Zeitangaben
-Folgende vordefinierten Formatierungen stehen zur Verfügung:
-format:date([style, {short, medium, long}]) 
-format:time([style, {short, medium, long}])
-format:dateTime([dateStyle, (short, medium, long)], dateStyle, (short, medium, long)])
-short, medium, long sind vordefinierter Datums und Zeitformate:
-Weiter können Datum- und Zeitwerte mit einem festen Pattern formatiert werden. (Siehe java.text.SimpleDateFormat):
-format:customDateTime([pattern])
-format:number(fractionDigits, groupThousends)
+    format:number([fractionDigits, Zahl)])
+    format:number([fractionDigits, Zahl],[groupThousends,{true/false}])
+
+With the fractionDigits you can define how many decimal places should be used and with the groupThousends you can activate the group by 1000 view.
+
+### Format date and time
+The following predefined Formatter are supported:
+
+    format:date([style, {short, medium, long}]) 
+    format:time([style, {short, medium, long}])
+    format:dateTime([dateStyle, (short, medium, long)], dateStyle, (short, medium, long)])
+
+short, medium, long are predefined date and time formats by Microsoft Word. Furthermore you can format date and time values with fixed patterns (cf. java.text.SimpleDateFormat):
+
+    format:customDateTime([pattern])
+    format:number(fractionDigits, groupThousends)
 
 ### Textformatierungen
-Content Controls können mit Textformatierungen wie fett, kursiv, Farbe usw. versehen werden wie normaler Text in einem Word-Dokument. Diese Formatierungen werden bei der Dokumentengenerierung übernommen.
+Content Controls can use textformats like bold, italic, color usw. like every other text in Microsoft Word document. This formats will also be used for the document genereation.
 
 ### Platzhalter nach der Dokumentengenerierung
 Die Content Controls werden nicht entfernt sondern nur deren Inhalt ersetzt. Dabei wird die Darstellung der Elemente angepasst und das Attribut Show as wird auf Bounding Box gesetzt. Dadurch bleibt die Konfiguration erhalten, aber die Platzhalter-Markierungen sind verborgen und der eingefügte Inhalt wird als normaler Text dargestellt.
