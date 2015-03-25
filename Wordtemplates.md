@@ -45,7 +45,7 @@ wte4j bietet ein GUI zur Verwaltung der gespeicherten Vorlagen. Die Vorlagen wer
  
 ## Aktionen des Kontextmenüs
 
-![Contextmenu](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-admin-UI-contextmenu.png)
+![Contextmenu](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-admin-UI_contextmenu.png)
  
 **Download Template:** Mit dieser Funktion kann die aktuelle Vorlage herunter geladen und bearbeitet werden.
 
