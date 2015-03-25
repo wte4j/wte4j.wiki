@@ -29,11 +29,11 @@ Or select URI and enter the Uri from your fork: e.g.: git@github.com:ofreivogel/
 # Setup project
 Next step is create the eclipse projects of wte4j modules: Select File > Import > Existing Maven Projects. Browse to the location of the local wte4j repository and select "Finish"
 
-![import-project-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-01.png)
+![import-projects-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-projects-01.png)
 
 Eclipse will ask you how to handle the unknown openjpa-maven-plugin. Set the status for all plugins to resolve later:
 
-![mport-project-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-02.png)
+![import-projects-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-projects-02.png)
 
 Click "Finish".
 
