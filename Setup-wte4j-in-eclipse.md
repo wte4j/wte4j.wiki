@@ -73,7 +73,7 @@ Open eclipse run configuration and select "google web application" and click on 
 
 ![gwt-code-server-03.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/gwt-code-server-03.png)
 
-Start the new configuration and then start the tomcat server. For more information about the super dev mode of GWT see [Super Dev Mode @ GWT | http://www.gwtproject.org/articles/superdevmode.html]
+Start the new configuration and then start the tomcat server. For more information about the super dev mode of GWT see [GWT Documentation](http://www.gwtproject.org/articles/superdevmode.html)
 
 
 
