@@ -58,7 +58,7 @@ Before you deploy the wte4j-admin in tomcat from eclipse you have to run the mav
 
 and click run.
 
-If you do not define a database connection in WEB-INF/wte.properties a HSQL-Database named wte4j is started automatically.
+If you do not define a database connection in WEB-INF/wte.properties a HSQL-Database named wte4j is started automatically and used in the application.
 
 
 
