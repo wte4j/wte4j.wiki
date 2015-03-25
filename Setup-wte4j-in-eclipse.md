@@ -48,20 +48,32 @@ Now we should compile the gwt part: right click on the wte4j-admin project, sele
 
 # Run wte4j-admin from eclipse
 
-We recommend to run the web application on tomcat. First you have to register a Tomcat 7 ore higher in eclipse. Then edit the tomcat-user.xml of the tomcat-server in eclipse. Add the role "wte4j-admin" and a user which have this role. You can use this user to log in in the web application later on:
+We recommend to run the web application on apache tomcat. First you have to register a Tomcat 7 or higher in eclipse. Then edit the tomcat-user.xml of the tomcat-server: Add the role "wte4j-admin" and a user which have this role. You can use this user to log in in the web application later on:
 
 ![run-wte4j-admin-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/rrun-wte4j-admin-01.png)
 
-Before you deploy the wte4j-admin in tomcat from eclipse you have to run the maven phase process-classes. This will enhance some classes used by openJpa, which is used as JPA provider. You should refresh the workspace after running maven. Then you can deploy the project and start tomcat. To run the maven right click on the wte4j-admin project select run as > maven build ...
+Before you deploy the wte4j-admin module in tomcat from eclipse you have to run the maven phase process-classes. To run maven right click on the wte4j-admin project select run as > maven build ...
 
-![run-wte4j-admin-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/rrun-wte4j-admin-02.png)
+![run-wte4j-admin-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/run-wte4j-admin-02.png)
 
 and click run.
 
+This will enhance some classes used by openJpa, which is used as JPA provider. You should refresh the workspace after running maven. Then you can deploy the project and start tomcat. 
+
 If you do not define a database connection in WEB-INF/wte.properties a HSQL-Database named wte4j is started automatically and used in the application.
 
+# Activate GWT Super Dev Mode
 
+If you want to activate incremental build of the classes compiled by gwt you can run a gwt code server:
+Open eclipse run configuration and select "google web application" and click on the "new lunch configuration" button: 
 
+![gwt-code-server-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/gwt-code-server-01.png)
+
+![gwt-code-server-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/gwt-code-server-02.png)
+
+![gwt-code-server-03.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/gwt-code-server-03.png)
+
+Start the new configuration and then start the tomcat server. For more information about the super dev mode of GWT see [Super Dev Mode @ GWT | http://www.gwtproject.org/articles/superdevmode.html]
 
 
 
