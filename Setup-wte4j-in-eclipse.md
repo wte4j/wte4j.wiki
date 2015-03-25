@@ -1,4 +1,4 @@
-# Checkout Source form GitHub with eclipse
+# Checkout Source form GitHub
 First you need a Eclipse for Java EE (current version is eclipse luna) with the following plugins installed:
 * **m2eclipse** (Install it from eclipse market place)
 * **eGit**: http://download.eclipse.org/egit/updates
@@ -24,7 +24,25 @@ Open the git perspective (Window > Open Perspective > Other > Git). Click "Clone
 Or select URI and enter the Uri from your fork: e.g.: git@github.com:ofreivogel/wte4j.git
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/clone-repo-03.png)
 
-# Setup Project in Eclipse
+# Setup project
+Next step is create the eclipse projects of wte4j modules: Select File > Import > Existing Maven Projects. Browse to the location of the local wte4j repository and select "Finish"
+
+![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-01.png)
+
+Eclipse will ask you how to handle the unknown openjpa-maven-plugin. Set the status for all plugins to resolve later:
+
+![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-02.png)
+
+Click "Finish".
+
+## Setup gwt in wte4j-admin
+First run a maven clean and maven install tasks in eclipse. Then right click on the wte4j-admin module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
+
+![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-01.png)
+
+![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
+
+select
 
 
 
