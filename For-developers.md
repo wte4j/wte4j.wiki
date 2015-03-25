@@ -1,21 +1,18 @@
-# Userguide für Entwickler
+# Usage of the API
 
-## Verwendung der API
-
-### Zugriff auf wte4j
-
-Zugriff auf die Funktionen der Engine erfolgt über das Interface ch.born.wte.TemplateEngine. Da die Engine eine normale Spring-Bean mit der ID „wordTemplateEngine“ ist, erfolgt der Zugriff auf die Engine über die in Spring üblichen Arten:
+## Access wte4j
+To access to the wte4j operations take place over the interface `ch.born.wte.TemplateEngine`. You can easy use the wte4j as a simple Spring-Bean with the ID „wordTemplateEngine“. The binding is done with Spring:
 
 Injection:
 
     @Autowired
     private TemplateEngine wte4j;
 
-Via Spring-Applicationcontext:
+Spring-Applicationcontext:
 
     TemplateEngine wte4j=context.getBean(TemplateEngine.class);
 
-### Erstellen einer Vorlage
+## Create a template
 
     TemplateBuilder<Foo> builder = wte4j.getTemplateBuilder(Foo.class);
     Template<Integer> template = builder.setDocumentName(documentName)
@@ -23,14 +20,14 @@ Via Spring-Applicationcontext:
     		.setAuthor(new User(userId,displayName))
     		.build();
 
-### Speichern einer Vorlage
+## Save a template
 
     Template<Foo> template = ....
     ....
     TemplateRepository repository = wte4j.getTemplateRepository();
     template = repository.persist(template);
 
-### Generieren von Dokumenten aus einer Vorlage
+## Generate documents based on a template
 
     Foo data = ....
     String templateName = "foo"
