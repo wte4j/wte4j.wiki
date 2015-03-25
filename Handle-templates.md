@@ -39,7 +39,7 @@ short, medium, long are predefined date and time formats by Microsoft Word. Furt
     format:number(fractionDigits, groupThousends)
 
 ### Textformatierungen
-Content Controls can use textformats like **bold**, _italic_, <span color=rgb(0,128,0)>color</span> usw. like every other text in Microsoft Word document. This formats will also be used for the document genereation.
+Content Controls can use textformats like **bold**, _italic_, <font color = "00FF00">color</font> usw. like every other text in Microsoft Word document. This formats will also be used for the document genereation.
 
 ### Platzhalter nach der Dokumentengenerierung
 Die Content Controls werden nicht entfernt sondern nur deren Inhalt ersetzt. Dabei wird die Darstellung der Elemente angepasst und das Attribut Show as wird auf Bounding Box gesetzt. Dadurch bleibt die Konfiguration erhalten, aber die Platzhalter-Markierungen sind verborgen und der eingefügte Inhalt wird als normaler Text dargestellt.
