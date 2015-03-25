@@ -29,20 +29,20 @@ Or select URI and enter the Uri from your fork: e.g.: git@github.com:ofreivogel/
 # Setup project
 Next step is create the eclipse projects of wte4j modules: Select File > Import > Existing Maven Projects. Browse to the location of the local wte4j repository and select "Finish"
 
-![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-01.png)
+![import-project-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-01.png)
 
 Eclipse will ask you how to handle the unknown openjpa-maven-plugin. Set the status for all plugins to resolve later:
 
-![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-02.png)
+![mport-project-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/import-project-02.png)
 
 Click "Finish".
 
 ## Setup gwt in wte4j-admin
 First run a maven clean and maven install tasks in eclipse and refresh the projects. Then right click on the wte4j-admin module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
 
-![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-01.png)
+![setup-gwt-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-01.png)
 
-![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
+![setup-gwt-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
 
 Now we should compile the gwt part: right click on the wte4j-admin project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin/target/gwtWebAppDirectory.
 
