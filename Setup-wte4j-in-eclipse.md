@@ -46,7 +46,7 @@ First run a maven clean and maven install tasks in eclipse and refresh the proje
 
 Now we should compile the gwt part: right click on the wte4j-admin project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin/target/gwtWebAppDirectory.
 
-Now you can deploy wte4j-admin in a Servlet-Container like Tomcat 7 form within eclipse.  
+
 
 
 
