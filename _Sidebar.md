@@ -12,7 +12,7 @@
 * [[Integrate wte4j-admin | https://github.com/wte4j/wte4j/wiki/Integrate-wte4j-admin-in-an-exsisting-Servlet-3.0-webapplication]]
 * [[DB Schema]]
 
-**Concept of wte4j**
+**Basic information**
 * [[Most important components | The most important components]]
 * [[Templates & dynamic content | Templates and dynamic content]]
 * [[Handle templates]]
