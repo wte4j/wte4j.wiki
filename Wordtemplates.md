@@ -66,10 +66,12 @@ wte4j bietet ein GUI zur Verwaltung der gespeicherten Vorlagen. Die Vorlagen wer
 Zugriff auf die Funktionen der Engine erfolgt über das Interface ch.born.wte.TemplateEngine. Da die Engine eine normale Spring-Bean mit der ID „wordTemplateEngine“ ist, erfolgt der Zugriff auf die Engine über die in Spring üblichen Arten:
 
 Injection:
+
     @Autowired
     private TemplateEngine wte4j;
 
 Via Spring-Applicationcontext:
+
     TemplateEngine wte4j=context.getBean(TemplateEngine.class);
 
 ### Erstellen einer Vorlage
