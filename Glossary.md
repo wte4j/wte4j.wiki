@@ -12,6 +12,10 @@
  <td>It's a document with a name and a language that describe and identify its content (e.g. delivery note, order confirmation, ...).</td>
 </tr>
 <tr>
+ <td>Template</td>
+ <td>A template is... **TODO**</td>
+</tr>
+<tr>
  <td>Data model</td>
  <td>Structure of the data that a template can contain.</td>
 </tr>
