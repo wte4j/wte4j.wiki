@@ -5,7 +5,7 @@ The core module of this project follows the structure shown in the diagram below
 <table>
 <tr>
 <th>Name</th>
-<th>Beschreibung</th>
+<th>Description</th>
 </tr>
 <tr>
 <td>FormatterRegistry</td>
