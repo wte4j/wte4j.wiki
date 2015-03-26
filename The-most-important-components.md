@@ -1,3 +1,4 @@
+The core module of this project follows the structure shown in the diagram below. For a detailed description of each component refer to the following table.
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/Components.png)
 <table>
 <tr>
