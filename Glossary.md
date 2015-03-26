@@ -9,7 +9,7 @@
 </tr>
 <tr>
  <td>Document</td>
- <td>It's a document with a name and a language to describe and identify its content (e.g. delivery note, order confirmation, ...).</td>
+ <td>It's a document with a name and a language that describe and identify its content (e.g. delivery note, order confirmation, ...).</td>
 </tr>
 <tr>
  <td>Data model</td>
