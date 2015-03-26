@@ -16,11 +16,11 @@
  <td>A template is... **TODO**</td>
 </tr>
 <tr>
- <td>Base template</td>
- <td>A basic Word template that is created by the wte4j based on the defined data model.</td>
-</tr>
-<tr>
  <td>Data model</td>
  <td>Structure of the data that a template can contain.</td>
+</tr>
+<tr>
+ <td>Base template</td>
+ <td>A basic Word template that is created by the wte4j based on the defined data model.</td>
 </tr>
 </table>
