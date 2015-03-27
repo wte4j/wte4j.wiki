@@ -17,7 +17,7 @@ Step 1 (optional, but recommended): To create a fork, log in to GitHub, visit ht
 Step 2: Create your local repository (git clone)
 
 To do it from within Eclipse: 
-Open the git perspective (Window > Open Perspective > Other > Git). Click "Clone a Git Repository", select GitHub and search for wte4j and select wte4j/wte4j or your fork:
+Open the git perspective (Window > Open Perspective > Other > Git). Click "Clone a Git Repository", select GitHub and search for wte4j and select wte4j/wte4j or your fork (if your fork not appears in the search result -> use the URI method below):
 
 ![Componentdiagramm](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/clone-repo-01.png)
 
