@@ -3,7 +3,7 @@ First you need a Eclipse for Java EE (current version is eclipse luna) with the 
 * **Maven Integration for Eclipse** (Install it from eclipse market place)
 * **Eclipse Git Team Provider (eGit)**: http://download.eclipse.org/egit/updates
 * **GitHub eclipse integration**: http://download.eclipse.org/egit/github/updates
-* **Google plugin & Developer Tools** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
+* **Google plugin** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
 * optional: **Spring IDE** (Install it from eclipse market place)
 
 Make sure eclipse has a JDK 7 registered and not only a jre. (Window > Preferences > Java > Installed JREs)
