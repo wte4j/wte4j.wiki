@@ -13,6 +13,7 @@ To generate a document, wte4j will perform these steps:
 ![Document generation](https://github.com/wte4j/wte4j/blob/master/doc/images/GenerateDocument.png)
 
 ## Creating a template
-![Creating a template](https://github.com/wte4j/wte4j/blob/master/doc/images/CreateNewTemplate.png)
 
-The creation of a new template is done by using the TemplateBuilder. The TemplateBuilder creates on the base of the defined data model (inputtyps and properties) a base-template. The TemplateBuilder uses the WteModelSerivce for this purpose. The WteModelService delivers the elements of the data model (keys and content typs) to the TemplateBuilder. For every element the TemplateBuilder creates a content control in the base template. The base template can now be edited in Microsoft Word.
+The creation of a new template is done by using the TemplateBuilder. The TemplateBuilder creates on the base of the defined data model (input types and properties) a base-template. The TemplateBuilder uses the WteModelSerivce for this purpose. The WteModelService delivers the elements of the data model (keys and content typs) to the TemplateBuilder. For every element the TemplateBuilder creates a content control in the base template. The base template can now be edited in Microsoft Word.
+
+![Creating a template](https://github.com/wte4j/wte4j/blob/master/doc/images/CreateNewTemplate.png)
