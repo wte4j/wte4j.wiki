@@ -1,6 +1,6 @@
 # Checkout Source form GitHub
 First you need a Eclipse for Java EE (current version is eclipse luna) with the following plugins installed:
-* **m2eclipse** (Install it from eclipse market place)
+* **Maven Integration for Eclipse** (Install it from eclipse market place)
 * **eGit**: http://download.eclipse.org/egit/updates
 * **GitHub eclipse integration**: http://download.eclipse.org/egit/github/updates
 * **Google plugin** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
