@@ -6,7 +6,7 @@ First you need a Eclipse for Java EE (current version is eclipse luna) with the 
 * **Google plugin** [https://developers.google.com/eclipse/](https://developers.google.com/eclipse/)
 * optional: **Spring IDE** (Install it from eclipse market place)
 
-Make sure eclipse has a JDK 7 registered and not only a jre. (Window > Preferences > Java > installed JREs)
+Make sure eclipse has a JDK 7 registered and not only a jre. (Window > Preferences > Java > Installed JREs)
 
 With GitHub there a two ways to checkout the project: cloning and forking. Cloning gives you a copy of the source code you can work on, but without more, no easy way to contribute changes back. Forking sets you up with the source code, and makes it easy to contribute changes back.
 
