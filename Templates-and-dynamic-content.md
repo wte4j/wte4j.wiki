@@ -4,8 +4,11 @@ Each dynamic content is identified by a unique ID (`java.lang.String`). The WteD
 
 ## Document generation
 
-To generate a document, wte4j first looks up the correct template instance in the repository.
-After that, data will be added to the template. The template transfers the data in the third step to the WteModelService. The WteModelService encapsulates the received data in a WteDataModel. The Template fills the dynamic content into the template and adds the defined formats. The correct formats asks the template the FormatterFactory for matching Formatter-instances (checkout [[Own Formatters | Own Formatters]] for more information).
+To generate a document, wte4j will perform these steps:
+- look up the correct template instance in the repository
+- retrieve the data needed to fill in the template
+- use a WteModelService to encapsulate the received data in a WteDataModel
+- fill the dynamic content into the template and apply the correct formats (read more about [[formatters | Own Formatters]])
 
 ![Document generation](https://github.com/wte4j/wte4j/blob/master/doc/images/GenerateDocument.png)
 
