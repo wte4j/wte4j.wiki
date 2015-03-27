@@ -25,6 +25,6 @@ The core module of this project follows the structure shown in the diagram below
 </tr>
 <tr>
 <td>Template</td>
-<td>Represents a specific template. It creates a document out of the template and the corresponding data. The data is asked from the WteModelService.</td>
+<td>Represents a template and can create a document using data retrieved with a WteModelService.</td>
 </tr>
 </table>
