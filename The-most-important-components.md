@@ -9,19 +9,19 @@ The core module of this project follows the structure shown in the diagram below
 </tr>
 <tr>
 <td>FormatterRegistry</td>
-<td>The FormatterRegistry is the factory for Formatters. Formatters convert objects into text. This text can be used to place into a template to get a readable document out of the data and the template.</td>
+<td>The FormatterRegistry is a Formatter factory. Formatters convert java objects into text that is used to replace placeholders in templates.</td>
 </tr>
 <tr>
 <td>TemplateRepository</td>
-<td>Manages the templates. In this component templates one can make templates persistent, search for templates, check templates out for editing and check in templates for useage.</td>
+<td>This component enables the storage and retrieval of templates.</td>
 </tr>
 <tr>
 <td>TemplateBuilder</td>
-<td>The TemplateBuilder creates a raw template out of the defined data model. </td>
+<td>The TemplateBuilder creates a raw template out of a specified data model. </td>
 </tr>
 <tr>
 <td>WteModelService</td>
-<td>The WteModelService prepares the dynamic content based on the data model. Additionally the WteModelService converts the content for a specific template into an internal Datamodel for a specific document. Depending on the used data it offers the possibility to implement different versions of the service.</td>
+<td>The WteModelService prepares the dynamic content based on data models and defines how to implement a new data model source.</td>
 </tr>
 <tr>
 <td>Template</td>
