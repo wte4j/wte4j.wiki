@@ -37,22 +37,22 @@ Eclipse will ask you how to handle the unknown openjpa-maven-plugin. Set the sta
 
 Click "Finish".
 
-## Setup gwt in wte4j-admin
-First run a maven clean and maven install tasks in eclipse and refresh the projects. Then right click on the wte4j-admin module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
+## Setup gwt in wte4j-admin-war
+First run a maven clean and maven install tasks on the wte4j-parent project in eclipse and refresh the projects. Then right click on the wte4j-admin-war module and select Properties. Select "Google" and set the following settings for "Web Application" and  "Web Toolkit": 
 
 ![setup-gwt-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-01.png)
 
 ![setup-gwt-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
 
-Now we should compile the gwt part: right click on the wte4j-admin project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin/target/gwtWebAppDirectory.
+Now we should compile the gwt part: right click on the wte4j-admin-war project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin-war/target/gwtWebAppDirectory.
 
 # Run wte4j-admin from eclipse
 
 We recommend to run the web application on apache tomcat. First you have to register a Tomcat 7 or higher in eclipse. Then edit the tomcat-user.xml of the tomcat-server: Add the role "wte4j-admin" and a user which have this role. You can use this user to log in in the web application later on:
 
-![run-wte4j-admin-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/rrun-wte4j-admin-01.png)
+![run-wte4j-admin-01.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/run-wte4j-admin-01.png)
 
-Before you deploy the wte4j-admin module in tomcat from eclipse you have to run the maven phase process-classes. To run maven right click on the wte4j-admin project select run as > maven build ...
+Before you deploy the wte4j-admin module in tomcat from eclipse you have to run the maven phase process-classes. To run maven right click on the wte4j-admin-war project select run as > maven build ...
 
 ![run-wte4j-admin-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/run-wte4j-admin-02.png)
 
@@ -62,7 +62,7 @@ This will enhance some classes used by openJpa, which is used as JPA provider. Y
 
 If you do not define a database connection in WEB-INF/wte.properties a HSQL-Database named wte4j is started automatically and used in the application.
 
-# Activate GWT Super Dev Mode
+## Activate GWT Super Dev Mode
 
 If you want to activate incremental build of the classes compiled by gwt you can run a gwt code server:
 Open eclipse run configuration and select "google web application" and click on the "new lunch configuration" button: 
