@@ -44,7 +44,7 @@ First run a maven clean and maven install tasks on the wte4j-parent project in e
 
 ![setup-gwt-02.png](https://github.com/wte4j/wte4j/blob/master/doc/images/wte4j-eclipse-setup/setup-gwt-02.png)
 
-Now we should compile the gwt part: right click on the wte4j-admin-war project, select google > compile. Eclipse will ask you for the war directory: select ..../wte4j-admin-war/target/gwtWebAppDirectory.
+Now we should compile the gwt part: right click on the wte4j-admin-war project, select google > GWT Compile. Eclipse will ask you for the war directory: select ..../wte4j-admin-war/target/gwtWebAppDirectory.
 
 # Run wte4j-admin from eclipse
 
