@@ -23,4 +23,5 @@
 
 **Collaborate**
 * [[Setup wte4j in Eclipse| Setup-wte4j-in-eclipse]]
+  *  [[Run wte4j-admin | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-admin-from-eclipse]]
   *  [[Run wte4j-showcase | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-showcase-from-eclipse]]
