@@ -36,7 +36,7 @@ First of all you need to [[Setup & configure]] the wte4j-core. Additionally you 
      <import resource="classpath:/wte4j-admin-application-context.xml"/>
 
 # Step 3
-On your webside where you want the wte4j-admin GUI to be shown, add `<div>`-tag with the id "wte4j-admin":
+On your webside where you want the wte4j-admin GUI to be shown, add a `<div>`-tag with the id "wte4j-admin":
 
      <div id=“wte4j-admin“>
 
