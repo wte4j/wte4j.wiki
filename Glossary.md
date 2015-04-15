@@ -13,7 +13,7 @@
 </tr>
 <tr>
  <td>Template</td>
- <td>A template is... **TODO**</td>
+ <td>A template is the "look&feel"-model of the document holding content-controls as placeholder for the dynamic content.</td>
 </tr>
 <tr>
  <td>Data model</td>
