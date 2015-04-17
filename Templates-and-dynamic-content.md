@@ -1,4 +1,4 @@
-The base for generated documents are Microsoft Word-Documents in their XML-format (`.docx` and `.dotx`). Content controls are used as placeholders for the dynamic content. Go [[here | Wordtemplates]] for a detailed guide on content controls. 
+The base for generated documents are Microsoft Word-Documents in their XML-format (`.docx` and `.dotx`). Content controls are used as placeholders for the dynamic content. Go [[here | Handle templates]] for a detailed guide on content controls. 
 
 Each dynamic content is identified by a unique ID (`java.lang.String`). The WteDataModel instances created by the WteModelService are responsible for resolving these IDs with the corresponding content. To customize the creation of a WteDataModel, the WteModelService accepts a set of properties which can be defined for each template.
 
