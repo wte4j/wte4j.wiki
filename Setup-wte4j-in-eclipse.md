@@ -76,7 +76,7 @@ Open eclipse run configuration and select "google web application" and click on 
 Start the new configuration and then start the tomcat server. For more information about the super dev mode of GWT see [GWT Documentation](http://www.gwtproject.org/articles/superdevmode.html)
 
 # Run wte4j-showcase from eclipse
-To run the wte4j-showcase from eclispe you have to redo the steps described in [[Run wte4j-admin from eclipse | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-admin-from-eclipse]] on the project wte4j-showcase > Make sure that you either deploy wte4j-admin-war or wte4j-showcase.
+To run the wte4j-showcase from eclispe you have to redo the steps described in [[Run wte4j-admin from eclipse | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-admin-from-eclipse]] on the project wte4j-showcase. **Make sure that you either deploy wte4j-admin-war or wte4j-showcase.**
 
 
  
