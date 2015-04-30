@@ -7,7 +7,7 @@ The access to the saved templates is handled via JPA 2.0.
 ## Servlet 3.0
 Wte4j-admin needs a Servlet-3.0 compatible Servlet container.
 ## Maven 3.X
-Wte4j modules are Maven artifacts. The simplest usage in a project is to access wte4j via Maven so that all the dependencies are solved automatically.
+Wte4j modules are Maven artifacts. The simplest usage in a project is to access wte4j via Maven so that all the dependencies are solved automatically. Currently the wte4j modules are not available from the maven central repository. You have to build it your self.
 
 # Add wte4j and dependencies
 Within projects built with Maven you can add wte4j as follows:
