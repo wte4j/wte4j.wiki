@@ -32,7 +32,7 @@ If your web application is already a Maven project you simply have to add the fo
 The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Step 2
-First of all you need to [[Setup & configure]] the wte4j-core. Additionally you have to import wte4j-admin-application-context.xml into your Spring configuration. Excample is shown below:
+First of all you need to [[Setup & configure wte4j-core]] the wte4j-core. Additionally you have to import wte4j-admin-application-context.xml into your Spring configuration. Excample is shown below:
 
      <import resource="classpath:/wte4j-admin-application-context.xml"/>
 # Step 3
