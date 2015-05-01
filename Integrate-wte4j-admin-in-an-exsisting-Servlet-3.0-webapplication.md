@@ -3,7 +3,8 @@ The wte4j-admin module is provided as a web fragment in the sense of the servlet
 
 1. Import the wte4j-admin-webfragment jar into your web application.
 2. Register the Spring beans of wte4j in the Spring context of your application.
-3. Add wte4j-admin GUI in one of the websites of your application.
+3. Add Springs RequestContextListener to your web.xml if not allready added
+4. Add wte4j-admin GUI in one of the websites of your application.
 
 A detail description of each step you find below.
 
@@ -34,8 +35,12 @@ The wte4j uses SLF4J as logging Framework. Depending on the used logging framewo
 First of all you need to [[Setup & configure]] the wte4j-core. Additionally you have to import wte4j-admin-application-context.xml into your Spring configuration. Excample is shown below:
 
      <import resource="classpath:/wte4j-admin-application-context.xml"/>
-
 # Step 3
+     <listener>
+         <listener-class>org.springframework.web.context.request.RequestContextListener</listener-class>
+     </listener>
+
+# Step 4
 On your webside where you want the wte4j-admin GUI to be shown, add a `<div>`-tag with the id "wte4j-admin":
 
      <div id=“wte4j-admin“>
