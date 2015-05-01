@@ -9,7 +9,7 @@
 
 **Installation**
 * [[First steps]]
-* [[Setup & configure]]
+* [[Setup & configure wte4j-core]]
   * [[Preconditions | https://github.com/wte4j/wte4j/wiki/Setup-&-configure#preconditions]]
   * [[Add wte4j and dependencies | https://github.com/wte4j/wte4j/wiki/Setup-&-configure#add-wte4j-and-dependencies]]
   * [[Setup JPA 2.0 | https://github.com/wte4j/wte4j/wiki/Setup-&-configure#setup-jpa-20]]
