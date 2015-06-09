@@ -1,6 +1,6 @@
 # Requirements
 You need a account for [OOSRH of Sonatype](http://central.sonatype.org/pages/ossrh-guide.html#deployment)
-And pgp installed for signgin ([Guide for pgp on Sonatype](http://central.sonatype.org/pages/working-with-pgp-signatures.html))
+And pgp installed for signgin ([Guide for gpg on Sonatype](http://central.sonatype.org/pages/working-with-pgp-signatures.html))
 
 # Maven Settings
 
