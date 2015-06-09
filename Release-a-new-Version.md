@@ -1,10 +1,10 @@
 Currently the release of a new version an publish it in the maven central repository is a manual task. Snaphots are build an loaded to [OOSRH Snapshot Repository](https://oss.sonatype.org/content/repositories/snapshots/) automatically by continuous integration builds.
 
-# Requirements
+### Requirements
 You need a account for [OOSRH of Sonatype](http://central.sonatype.org/pages/ossrh-guide.html#deployment)
 And gpg installed for signing ([Guide for gpg on Sonatype](http://central.sonatype.org/pages/working-with-pgp-signatures.html))
 
-# Maven Settings
+### Maven Settings
 You need the following entries in your settings.xml for maven (~/.m2/settings.xml):
  ```
    <settings>
@@ -22,7 +22,7 @@ You need the following entries in your settings.xml for maven (~/.m2/settings.xm
    ......
    </settings>
 ```
-# Perform the release
+### Perform the release
 
 ```
    mvn clean release:prepare 
