@@ -13,22 +13,16 @@ You need the following entries in your settings.xml for maven (~/.m2/settings.xm
        <username>yourJiraAccount</username>
        <password>yourJiraPassword</password>
    <server>
-   ......
-   <profiles>
-       <profile>
-          <id>ossrh</id>
-          <activation>
-          <activeByDefault>true</activeByDefault>
-          </activation>
-          <properties>
-             <gpg.executable>gpg</gpg.executable>
-             <gpg.passphrase>the_pass_phrase</gpg.passphrase>
-          </properties>
-       </profile>
-   </profiles>
+   <server>
+      <id>gpg.passphrase</id>
+      <passphrase>clear or encrypted text</passphrase>
+   </server>
+   
    ......
    </settings>
 ```
 # Perform the release
 
-
+´´´
+   mvn clean release:prepare -Prelease
+   mvn release:perform
