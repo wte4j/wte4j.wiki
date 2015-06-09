@@ -5,6 +5,7 @@ And pgp installed for signgin ([Guide for gpg on Sonatype](http://central.sonaty
 # Maven Settings
 
 You need the following entries in your settings.xml for maven (~/.m2/settings.xml):
+ ```
    <settings>
    ......
    <server>
@@ -27,7 +28,7 @@ You need the following entries in your settings.xml for maven (~/.m2/settings.xm
    </profiles>
    ......
    </settings>
-
+```
 # Perform the release
 
 
