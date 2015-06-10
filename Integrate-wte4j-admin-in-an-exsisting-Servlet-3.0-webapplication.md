@@ -10,7 +10,7 @@ A detail description of each step you find below.
 
 # Step 1
 If your web application is already a Maven project you simply have to add the following artifacts as dependencies:
-
+``` 
     <dependency>
     	<groupId>org.wte4j</groupId>
     	<artifactId>wte4j-core</artifactId>
@@ -28,17 +28,26 @@ If your web application is already a Maven project you simply have to add the fo
     	<artifactId>[slf4j-log4j12]</artifactId>
     	<version>1.7.7 </version>
     </dependency>
-
+``` 
 The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Step 2
-First of all you need to [[Setup & configure wte4j-core]] the wte4j-core. Additionally you have to import wte4j-admin-application-context.xml into your Spring configuration. Excample is shown below:
-
-     <import resource="classpath:/wte4j-admin-application-context.xml"/>
+First of all you need to [[Setup & configure wte4j-core]] the wte4j-core. Additionally you have to import org.wte4j.ui.server.config.Wte4jAdminConfig class into your Spring configuration. Example is shown below:
+``` 
+<beans
+    <context:annotation-config/>
+    ...
+    <bean class="org.wte4j.ui.server.config.Wte4jAdminConfig"/>
+    ....
+</beans>         
+``` 
 # Step 3
+Add the following listener to your web.xml:
+``` 
      <listener>
          <listener-class>org.springframework.web.context.request.RequestContextListener</listener-class>
      </listener>
+``` 
 
 # Step 4
 On your webside where you want the wte4j-admin GUI to be shown, add a `<div>`-tag with the id "wte4j-admin":
