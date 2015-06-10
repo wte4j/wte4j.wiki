@@ -32,7 +32,7 @@ If your web application is already a Maven project you simply have to add the fo
 The wte4j uses SLF4J as logging Framework. Depending on the used logging framework used by the application, the correct "SLF4J Binding" should be used as well. In this example we use log4j but also Log4j2, Logback, JDK-Logging and console output are supported alternatives of SLF4J.
 
 # Step 2
-First of all you need to [[Setup & configure wte4j-core]] the wte4j-core. Additionally you have to import org.wte4j.ui.server.config.Wte4jAdminConfig class into your Spring configuration. Example is shown below:
+First of all you need to [[Setup the wte4j-core module|Setup & configure wte4j-core]]. Additionally you have to import org.wte4j.ui.server.config.Wte4jAdminConfig class into your Spring configuration. Examples are shown below:
 ``` 
 <beans
     <context:annotation-config/>
@@ -40,7 +40,13 @@ First of all you need to [[Setup & configure wte4j-core]] the wte4j-core. Additi
     <bean class="org.wte4j.ui.server.config.Wte4jAdminConfig"/>
     ....
 </beans>         
-``` 
+```java 
+    @Configuration
+    @Import({Wte4jAdminConfig.class, .... })
+    public class MyConfiguration {
+      ....
+   }
+```
 # Step 3
 Add the following listener to your web.xml:
 ``` 
