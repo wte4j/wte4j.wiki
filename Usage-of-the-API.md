@@ -33,8 +33,6 @@ Spring-Applicationcontext:
     TemplateRepository repository = wte4j.getTemplateRepository();
     Template<Model> template= repository.getTemplate(templateName, 
     		language, Foo.class);
-    File generated = new File(“generated.docx”);
-    template.toDocument(data, generated);
-    //OR
-    OutputStream out =...
+
+    OutputStream out =...;
     Template.toDocument(data, out);
