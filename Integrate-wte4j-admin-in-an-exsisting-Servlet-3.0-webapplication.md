@@ -40,7 +40,8 @@ First of all you need to [[Setup the wte4j-core module|Setup & configure wte4j-c
     <bean class="org.wte4j.ui.server.config.Wte4jAdminConfig"/>
     ....
 </beans>         
-```java 
+```
+``` 
     @Configuration
     @Import({Wte4jAdminConfig.class, .... })
     public class MyConfiguration {
