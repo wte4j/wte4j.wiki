@@ -19,7 +19,7 @@ If your web application is already a Maven project you simply have to add the fo
     
     <dependency>
     	<groupId>org.wte4j</groupId>
-    	<artifactId>wte4j-admin-webfragment</artifactId>
+    	<artifactId>wte4j-admin</artifactId>
     	<version>[Version]</version>
     </dependency>
     
