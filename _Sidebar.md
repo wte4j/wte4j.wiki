@@ -8,7 +8,6 @@
 * [[Handle templates]]
 
 **Installation**
-* [[First steps]]
 * [[Setup & configure wte4j-core]]
   * [[Preconditions | https://github.com/wte4j/wte4j/wiki/Setup-%26-configure-wte4j-core#preconditions]]
   * [[Add wte4j and dependencies | https://github.com/wte4j/wte4j/wiki/Setup-%26-configure-wte4j-core#add-wte4j-and-dependencies]]
