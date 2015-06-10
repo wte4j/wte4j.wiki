@@ -28,5 +28,5 @@
   *  [[Setup projects | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#setup-project]]
   *  [[Run wte4j-admin | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-admin-from-eclipse]]
   *  [[Run wte4j-showcase | https://github.com/wte4j/wte4j/wiki/Setup-wte4j-in-eclipse#run-wte4j-showcase-from-eclipse]]
-* [[Release-and-Plublish-to-Maven-Central]]
+* [[Release and plublish new version]]|Release-and-Plublish-to-Maven-Central]]
 
