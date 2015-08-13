@@ -1,5 +1,5 @@
 # Access wte4j
-To access to the wte4j operations take place over the interface `ch.born.wte.TemplateEngine`. You can easy use the wte4j as a simple Spring-Bean with the ID „wordTemplateEngine“. The binding is done with Spring:
+To access to the wte4j operations take place over the interface `org.wte4j.TemplateEngine`. You can easy use the wte4j as a simple Spring-Bean with the ID „wordTemplateEngine“. The binding is done with Spring:
 
 Injection:
 
