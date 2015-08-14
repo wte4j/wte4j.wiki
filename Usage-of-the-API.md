@@ -20,19 +20,19 @@ Spring-Applicationcontext:
 
 # Save a template
 
-    Template<Foo> template = ....
-    ....
+    Template<Foo> template = ...;
+    ...
     TemplateRepository repository = wte4j.getTemplateRepository();
     template = repository.persist(template);
 
 # Generate documents based on a template
 
-    Foo data = ....
-    String templateName = "bar"
-    String language = "de"
+    Foo data = ...;
+    String templateName = "bar";
+    String language = "de";
     TemplateRepository repository = wte4j.getTemplateRepository();
     Template<Model> template = repository.getTemplate(templateName, 
     		language, Foo.class);
 
-    OutputStream out =...;
+    OutputStream out = ...;
     Template.toDocument(data, out);
