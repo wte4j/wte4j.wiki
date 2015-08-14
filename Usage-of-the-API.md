@@ -8,7 +8,7 @@ Injection:
 
 Spring-Applicationcontext:
 
-    TemplateEngine wte4j=context.getBean(TemplateEngine.class);
+    TemplateEngine wte4j = context.getBean(TemplateEngine.class);
 
 # Create a template
 
@@ -29,9 +29,9 @@ Spring-Applicationcontext:
 
     Foo data = ....
     String templateName = "bar"
-    String language= = "de"
+    String language = "de"
     TemplateRepository repository = wte4j.getTemplateRepository();
-    Template<Model> template= repository.getTemplate(templateName, 
+    Template<Model> template = repository.getTemplate(templateName, 
     		language, Foo.class);
 
     OutputStream out =...;
