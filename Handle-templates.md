@@ -30,8 +30,8 @@ The following predefined Formatter are supported:
 
     format:date([style, {short, medium, long}]) 
     format:time([style, {short, medium, long}])
-    format:dateTime([dateStyle, (short, medium, long)], 
-                     dateStyle, (short, medium, long)])
+    format:dateTime([dateStyle, {short, medium, long}], 
+                     timeStyle, {short, medium, long}])
 
 short, medium, long are predefined date and time formats by Microsoft Word. Furthermore you can format date and time values with fixed patterns (cf. java.text.SimpleDateFormat):
 
@@ -57,8 +57,8 @@ The wte4j admin GUI is used to manage the persistent templates. All templates ar
 
 **Update Template:** updates the existing template. If the template is locked by another user, there will be an exception displayed.
 
-**Lock Tempalte:** locks a template for edit. Only the user who locked the template can now edit and also unlock it.
+**Lock Template:** locks a template for edit. Only the user who locked the template can now edit and also unlock it.
 
-**Unlock Tempalte:** unlocks a template.
+**Unlock Template:** unlocks a template.
 
 **Delete Template:** deletes a template after confirming.
