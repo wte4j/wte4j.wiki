@@ -23,7 +23,7 @@ Within projects built with Maven you can add wte4j as follows:
       <dependency>
         <groupId>org.slf4j</groupId>
         <artifactId>[slf4j-log4j12]</artifactId>
-        <version>1.7.7 </version>
+        <version>1.7.7</version>
       </dependency>
       ....
     <dependencies>
@@ -110,7 +110,7 @@ Most of the Spring beans the wte4j-core modules uses are already preconfigured i
     <import resource="classpath:/wte4j-core-application-context.xml"/>
 
 ### Setup Wte4jModelService
-Wte4j needs a bean of the type org.wte4j.ModelService at runtime. This bean provides access to the data and transforms it into a form wte4j can use. You can either create it or use the existing implementation:
+Wte4j needs a bean of the type org.wte4j.WteModelService at runtime. This bean provides access to the data and transforms it into a form wte4j can use. You can either create it or use the existing implementation:
 
 <table>
 <tr>
